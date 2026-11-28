@@ -1,0 +1,10 @@
+*.lck
+*.kicad_prl
+*-backups/
+_autosave-*
+*.bak
+*.bck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*~
+.history/
