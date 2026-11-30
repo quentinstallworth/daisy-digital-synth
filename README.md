@@ -9,6 +9,6 @@ For my project, I used a 44-key Casio-SA76 keyboard, but there is no limit to th
 
 I began with identifying the matrix. The Casio SA-76 requires at least 44 individual switch pairs, so with a 14-cable ribbon, it could either be a 7x7, 8x6, or 6x8 matrix.
 
-Here is a simple [program](src/ribbon/ribbonator.cpp) I developed to tell me which pins where connected. Run this with by *installing the daisy [toolchain](https://docs.daisy.audio/tutorials/Understanding-the-Toolchain)* and running the makefile with *make program-dfu* if you're using a different keyboard. 
+Here is a simple [program](src/ribbon/ribbonator.cpp) I developed to tell me which pins where connected. Run this with by **_installing the daisy [toolchain](https://docs.daisy.audio/tutorials/Understanding-the-Toolchain)_** and running the makefile with *make program-dfu* if you're using a different keyboard. 
 
 Updates will be made to the project as I progress through!
