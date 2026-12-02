@@ -1297,6 +1297,193 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Diode:1N914"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1N914"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+				(at 0 -4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.vishay.com/docs/85622/1n914.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "100V 0.3A Small Signal Fast Switching Diode, DO-35"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*DO?35*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "1N914_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "1N914_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Display_Graphic:ER_OLEDM0.91_1x-I2C"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1448,6 +1635,221 @@
 					(at -10.16 -2.54 0)
 					(length 2.54)
 					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_MEC_5G"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_MEC_5G"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "MEC 5G single pole normally-open tactile switch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SW*MEC*5G*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_MEC_5G_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SW_MEC_5G_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "B"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4520,6 +4922,26 @@
 		)
 		(uuid "577148b4-8e5c-4331-933e-b3347ae6133e")
 	)
+	(text "Casio SA-76 keyboard matrix"
+		(exclude_from_sim no)
+		(at 33.274 160.782 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "634a4575-cadd-415d-abc3-5685973f1a54")
+	)
+	(text "*diode in series for each individual switch*"
+		(exclude_from_sim no)
+		(at 42.164 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8d4b9bbf-d3da-43a2-af43-a7b59bcd7654")
+	)
 	(text "mod wheels/extras"
 		(exclude_from_sim no)
 		(at 289.052 112.014 0)
@@ -4541,10 +4963,52 @@
 		(uuid "f6be8cd5-f90b-4700-b0a0-495c342205e7")
 	)
 	(junction
+		(at 66.04 254)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "01fd75e3-6ca7-4451-ba22-7d281bb850f4")
+	)
+	(junction
+		(at 142.24 254)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "046e64bd-606d-4b5c-84ea-6045887fcf3d")
+	)
+	(junction
 		(at 60.96 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "082aed63-e3b4-4fa9-9b5d-1396dbbe10b6")
+	)
+	(junction
+		(at 76.2 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0f8cc3c5-bade-4116-8cbc-62865137351c")
+	)
+	(junction
+		(at 127 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "12080cba-60a4-4426-a9ae-384926afb897")
+	)
+	(junction
+		(at 76.2 199.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "12406ed2-9b8e-4a66-b2f2-289b4bd0116f")
+	)
+	(junction
+		(at 116.84 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "16652b5f-4bf9-4701-90e5-dea7695a97c6")
+	)
+	(junction
+		(at 91.44 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17ffdfb6-dc9c-44ca-b34d-124af3905895")
 	)
 	(junction
 		(at 46.99 55.88)
@@ -4553,10 +5017,46 @@
 		(uuid "1d90861d-d8fb-45a7-8694-194ed02d8f82")
 	)
 	(junction
+		(at 139.7 212.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e65c1e7-6b05-4181-8d3e-39888679be8e")
+	)
+	(junction
+		(at 127 199.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1fedd6d6-05a2-4f29-bbed-c8e5d84554fe")
+	)
+	(junction
 		(at 111.76 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "22208ffe-3900-4dad-99a5-a73ff900df89")
+	)
+	(junction
+		(at 104.14 241.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2464201a-3882-43d0-921a-e91adaf30987")
+	)
+	(junction
+		(at 165.1 237.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "268c3886-69d8-4928-8c67-3900fc1b6d63")
+	)
+	(junction
+		(at 165.1 212.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28931eeb-b516-4383-95ea-bddd4e4b7ac8")
+	)
+	(junction
+		(at 78.74 241.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2df9ba5d-ca94-467f-a930-466e7ed998d4")
 	)
 	(junction
 		(at 125.73 83.82)
@@ -4569,6 +5069,54 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "312562b4-f3b8-4b15-82d7-45ceb9afa7cf")
+	)
+	(junction
+		(at 66.04 241.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "31875080-153d-40b3-b14f-7e6bd6c03b4c")
+	)
+	(junction
+		(at 129.54 241.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "348ad6fa-9be1-48a4-b241-13abd16887af")
+	)
+	(junction
+		(at 116.84 228.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "373823f4-3b70-4f13-a687-adcc05df032b")
+	)
+	(junction
+		(at 116.84 241.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "38a454e0-87b8-4711-92ef-f662da8a72d7")
+	)
+	(junction
+		(at 78.74 254)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e949f7b-4031-4ef0-9759-4b589bcdfe56")
+	)
+	(junction
+		(at 142.24 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "427b0943-e923-4fd7-8e1f-f7f77bad9802")
+	)
+	(junction
+		(at 104.14 228.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "457b26a0-a304-43ce-b000-71d315251137")
+	)
+	(junction
+		(at 152.4 212.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "462bf593-854f-4e6e-930d-a91455c06117")
 	)
 	(junction
 		(at 363.22 55.88)
@@ -4589,16 +5137,106 @@
 		(uuid "54615091-e5eb-4b27-82f0-e3492d3f4e0f")
 	)
 	(junction
+		(at 139.7 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "57d2973f-a32d-4a3a-9737-4396b613e174")
+	)
+	(junction
+		(at 78.74 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a397308-a2c9-4144-b4ff-70ca62e57f4e")
+	)
+	(junction
 		(at 358.14 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5b2b1790-ba52-4087-bffe-601e791826e6")
 	)
 	(junction
+		(at 104.14 254)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5cf367f2-d6de-4b6c-aa01-9f93e83237aa")
+	)
+	(junction
+		(at 139.7 237.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5cffde4f-a524-4ee5-9b07-e42246c06fef")
+	)
+	(junction
+		(at 114.3 237.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e7abdc7-ca43-445e-aa98-e00c016e3884")
+	)
+	(junction
+		(at 91.44 254)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ebe8f8a-d7c7-4459-bb82-6b7406b98d61")
+	)
+	(junction
+		(at 152.4 237.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "64f9de58-417d-468f-8833-eee0f8748c1f")
+	)
+	(junction
+		(at 76.2 237.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "66ade00b-b330-42a5-81d2-28fc23bec0d3")
+	)
+	(junction
 		(at 320.04 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "69a7f688-cf89-4655-8597-2ac33c067333")
+	)
+	(junction
+		(at 114.3 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6a95a238-a41c-4cfe-bdee-7489d9752ec1")
+	)
+	(junction
+		(at 165.1 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6d18d7c6-e537-4548-a52e-46cfdfb674d3")
+	)
+	(junction
+		(at 127 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7410226e-5907-4b15-b778-63464d02fbaa")
+	)
+	(junction
+		(at 116.84 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "771630db-215a-4ec4-b4dc-8c67fa34e438")
+	)
+	(junction
+		(at 139.7 199.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "79efa64a-7ee7-479c-b264-4f60381df2aa")
+	)
+	(junction
+		(at 129.54 228.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c0c83aa-3ecd-45ca-9b41-74334cb137f1")
+	)
+	(junction
+		(at 88.9 237.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "82d4cdc6-2800-4f9d-8980-fa4bc5a727d3")
 	)
 	(junction
 		(at 165.1 152.4)
@@ -4613,10 +5251,178 @@
 		(uuid "83b20bb2-1c07-4c4c-a4c9-27cc931eeb93")
 	)
 	(junction
+		(at 78.74 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8463bd88-4c5a-46c1-8a9d-b9ca35c3339f")
+	)
+	(junction
+		(at 88.9 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8905f520-0cb6-412c-be64-334b9ad24b2b")
+	)
+	(junction
+		(at 165.1 199.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "89255973-5c86-4ba7-987a-514f63526e62")
+	)
+	(junction
+		(at 142.24 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8dfc40a5-b7cf-443f-828c-ffd03e701003")
+	)
+	(junction
+		(at 129.54 254)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f2f35c7-1b20-4fb5-942f-382ede01b316")
+	)
+	(junction
+		(at 127 237.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f9d51a4-85e1-422c-91fa-7b1da34eee80")
+	)
+	(junction
+		(at 91.44 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "92e04878-3731-4a21-958a-0f0a900bd9da")
+	)
+	(junction
+		(at 165.1 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "940d40e5-8832-4d67-81d4-ec7cdb849d56")
+	)
+	(junction
+		(at 116.84 254)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99f64977-713e-4568-b33b-f65363dfd5cb")
+	)
+	(junction
+		(at 116.84 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9a5559bf-ba77-4066-bd00-d179ab78448f")
+	)
+	(junction
+		(at 88.9 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a080adf7-c675-4595-b500-a8e8c80e2a2c")
+	)
+	(junction
+		(at 66.04 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a24ef1df-bb5c-44bb-9c17-184fdde4408c")
+	)
+	(junction
 		(at 375.92 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a5ff99ca-316b-4898-92db-98005b82cd1b")
+	)
+	(junction
+		(at 114.3 199.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a626fe55-eb50-4a2f-8cf3-a99d090963f3")
+	)
+	(junction
+		(at 76.2 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a68d005d-7d7a-48f6-8e6e-9f5ef8ed5c1d")
+	)
+	(junction
+		(at 66.04 228.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ad7a70b7-bf85-4478-b638-c4ff19c57260")
+	)
+	(junction
+		(at 88.9 212.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "adcd679d-06c1-4cc3-8c30-f33fd6b8d2f5")
+	)
+	(junction
+		(at 129.54 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b25866db-93df-443e-b097-b273fc46d0be")
+	)
+	(junction
+		(at 129.54 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b3bcd962-119d-479f-a46e-6d008524c0c9")
+	)
+	(junction
+		(at 142.24 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b42a23b5-71c9-46ff-9276-562d9a12806d")
+	)
+	(junction
+		(at 101.6 237.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "baaaee20-9697-4f48-842c-8ed860f230a0")
+	)
+	(junction
+		(at 142.24 241.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bc3fd450-853b-458e-8a4d-689faabf5dec")
+	)
+	(junction
+		(at 114.3 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bcbc10c0-9292-45fa-81c0-d025426efe4d")
+	)
+	(junction
+		(at 101.6 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c20c6bac-2af2-4aab-96ed-b3bd3d9500be")
+	)
+	(junction
+		(at 127 212.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c56692ec-b789-4b4e-995c-c95fdd3cb6c9")
+	)
+	(junction
+		(at 78.74 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c6e41dbc-c61d-4840-aa0d-f2f682483a62")
+	)
+	(junction
+		(at 152.4 199.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c72b44df-9b76-4984-8f04-1cd626fa1a02")
+	)
+	(junction
+		(at 78.74 228.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c74fb22a-89e2-4031-b4c3-7ea9265ae449")
+	)
+	(junction
+		(at 104.14 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c9db0f48-ce03-4b64-9ee4-7ed1296ae4d5")
 	)
 	(junction
 		(at 363.22 66.04)
@@ -4631,16 +5437,130 @@
 		(uuid "d2384d28-a805-44f0-92c0-7a44ed542cb6")
 	)
 	(junction
+		(at 91.44 228.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d85af282-6d4c-41fe-bae7-b9dd031e6e69")
+	)
+	(junction
 		(at 113.03 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d8963ce3-e574-4550-bcbe-5d39f62f4531")
 	)
 	(junction
+		(at 91.44 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d8e514d6-b734-403f-8938-66ef36dfbd7a")
+	)
+	(junction
+		(at 66.04 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dc37895e-f2bb-4cbb-bff2-10f91d8010c8")
+	)
+	(junction
+		(at 76.2 212.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dc53407d-9f7f-4a07-ae45-6eb6436deddb")
+	)
+	(junction
+		(at 114.3 212.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e265fb66-8671-48a3-b306-9f584b231dfc")
+	)
+	(junction
+		(at 190.5 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e30e1b24-43e8-4fbc-8c8e-97543f03b03b")
+	)
+	(junction
+		(at 101.6 199.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e59db049-73f3-4d60-ba9a-da689cbdef15")
+	)
+	(junction
+		(at 101.6 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9907a27-41ca-4599-bee5-caf1cc041ac6")
+	)
+	(junction
+		(at 66.04 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ea0db285-cc28-48b8-b819-7b6918d39344")
+	)
+	(junction
+		(at 139.7 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eaa0492b-0034-48cd-8e20-49f24e244a92")
+	)
+	(junction
+		(at 104.14 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee2b98d9-fea0-4172-9780-7a38de54440e")
+	)
+	(junction
+		(at 152.4 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef96df51-0641-453d-aff8-5ad19f12ec86")
+	)
+	(junction
+		(at 101.6 212.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f05afe2a-eed3-4c04-99f1-22f29ae0e907")
+	)
+	(junction
+		(at 129.54 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f1d8897d-f7c8-4370-8f08-7156f1a7db3a")
+	)
+	(junction
 		(at 48.26 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f25be46f-e905-4842-bd08-c3b47cd667e5")
+	)
+	(junction
+		(at 88.9 199.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f2fb107f-9efc-422a-a1e5-57ef4c5c973d")
+	)
+	(junction
+		(at 152.4 224.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f79c5ee2-aed7-4592-bcf1-6e8cad8b0f2c")
+	)
+	(junction
+		(at 104.14 190.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9bce46d-49bb-4407-afed-fe6f84aa777a")
+	)
+	(junction
+		(at 142.24 228.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fb3de409-8100-4f62-8b65-90afb420473d")
+	)
+	(junction
+		(at 91.44 241.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fdf19995-d703-4d1e-a11d-23ff059c0743")
 	)
 	(no_connect
 		(at 213.36 73.66)
@@ -4676,13 +5596,43 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 55.88) (xy 213.36 55.88)
+			(xy 114.3 186.69) (xy 114.3 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02089f60-ee5c-4095-bea3-77006fb7d35a")
+	)
+	(wire
+		(pts
+			(xy 196.85 55.88) (xy 213.36 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "025f6468-40ab-469f-bcdb-b50b6f8a8309")
+	)
+	(wire
+		(pts
+			(xy 129.54 250.19) (xy 129.54 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0414248f-3563-4739-9d2a-d1eb020ab584")
+	)
+	(wire
+		(pts
+			(xy 31.75 204.47) (xy 30.48 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "049bd004-d6c5-41fd-aafd-fc8b48e379c5")
 	)
 	(wire
 		(pts
@@ -4696,6 +5646,46 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 186.69) (xy 116.84 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05de6076-7184-4eec-8a0e-0976c316f3ec")
+	)
+	(wire
+		(pts
+			(xy 78.74 224.79) (xy 78.74 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0833a816-055f-4978-9ab7-399a5611a82e")
+	)
+	(wire
+		(pts
+			(xy 78.74 228.6) (xy 91.44 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08462e8f-da40-4117-9377-77b1ee5e0364")
+	)
+	(wire
+		(pts
+			(xy 152.4 237.49) (xy 152.4 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08d60684-7a93-4a5b-90df-ffa4548b820a")
+	)
+	(wire
+		(pts
 			(xy 139.7 58.42) (xy 133.35 58.42)
 		)
 		(stroke
@@ -4706,13 +5696,63 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 48.26) (xy 213.36 48.26)
+			(xy 196.85 48.26) (xy 213.36 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "092021ec-d8dc-4675-a9c7-262e6eaaa550")
+	)
+	(wire
+		(pts
+			(xy 31.75 201.93) (xy 30.48 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0979153a-0bdf-4de7-9809-68fb48839de5")
+	)
+	(wire
+		(pts
+			(xy 154.94 186.69) (xy 154.94 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09a623f8-b6e8-4940-8a54-8396612e525c")
+	)
+	(wire
+		(pts
+			(xy 60.96 215.9) (xy 66.04 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0acb3f7b-7746-4cfb-b49f-54b41738986b")
+	)
+	(wire
+		(pts
+			(xy 31.75 234.95) (xy 30.48 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bbd4171-9e3f-43d2-bd20-fc72968ec22b")
+	)
+	(wire
+		(pts
+			(xy 127 224.79) (xy 127 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bd969fc-1d41-4a03-9f16-94e8cf339b8f")
 	)
 	(wire
 		(pts
@@ -4726,6 +5766,86 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 224.79) (xy 165.1 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ca05aac-cc0f-4bbc-9522-86d16e8c83ff")
+	)
+	(wire
+		(pts
+			(xy 114.3 237.49) (xy 114.3 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cde9c6d-410f-474f-a923-0ff1aa7a5b08")
+	)
+	(wire
+		(pts
+			(xy 91.44 250.19) (xy 91.44 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ce5faa1-c36b-4afd-849d-1481df4fa26c")
+	)
+	(wire
+		(pts
+			(xy 114.3 212.09) (xy 114.3 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d8c45e1-4698-4e14-8fe8-ae384e9416c3")
+	)
+	(wire
+		(pts
+			(xy 31.75 209.55) (xy 30.48 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0dcd508c-0365-4746-82bf-494979a7769b")
+	)
+	(wire
+		(pts
+			(xy 104.14 203.2) (xy 116.84 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e2a4f51-215d-4236-9afd-ed6e0052b263")
+	)
+	(wire
+		(pts
+			(xy 104.14 237.49) (xy 104.14 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e59bdbb-bc12-4da8-ae92-dc1d7bf4064d")
+	)
+	(wire
+		(pts
+			(xy 88.9 199.39) (xy 88.9 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fde1503-1db2-4d86-b0de-0798f47e154c")
+	)
+	(wire
+		(pts
 			(xy 123.19 43.18) (xy 123.19 50.8)
 		)
 		(stroke
@@ -4733,6 +5853,36 @@
 			(type default)
 		)
 		(uuid "0fefa9b4-e01f-47b2-9ec9-965939c579d6")
+	)
+	(wire
+		(pts
+			(xy 60.96 203.2) (xy 66.04 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ff25ab9-ce06-493f-85b8-e7db36b1ac3a")
+	)
+	(wire
+		(pts
+			(xy 101.6 237.49) (xy 101.6 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10803828-2504-48be-ad4d-d882ce15bd10")
+	)
+	(wire
+		(pts
+			(xy 31.75 222.25) (xy 30.48 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11015949-05b7-4ca7-971d-57756e7c8184")
 	)
 	(wire
 		(pts
@@ -4746,6 +5896,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 217.17) (xy 30.48 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "118f3fa3-2109-4866-a040-b056790d7937")
+	)
+	(wire
+		(pts
 			(xy 344.17 58.42) (xy 346.71 58.42)
 		)
 		(stroke
@@ -4753,6 +5913,16 @@
 			(type default)
 		)
 		(uuid "1357e35b-8e27-417c-ad7d-9866f082f7e0")
+	)
+	(wire
+		(pts
+			(xy 114.3 199.39) (xy 114.3 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13775e9e-6e2f-459c-8c3a-7d80971a046f")
 	)
 	(wire
 		(pts
@@ -4766,6 +5936,26 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 219.71) (xy 30.48 219.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13ed7a22-fa09-4496-a85d-d9bc4020b1c0")
+	)
+	(wire
+		(pts
+			(xy 104.14 250.19) (xy 104.14 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "149ca69d-37c3-4c45-a737-78f62e1a7149")
+	)
+	(wire
+		(pts
 			(xy 60.96 127) (xy 66.04 127)
 		)
 		(stroke
@@ -4773,6 +5963,16 @@
 			(type default)
 		)
 		(uuid "15f0e7e8-88d2-4a80-8798-74e6fc01b34c")
+	)
+	(wire
+		(pts
+			(xy 142.24 237.49) (xy 142.24 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1612d207-18b4-42f8-aeee-5933d05d2ed1")
 	)
 	(wire
 		(pts
@@ -4796,7 +5996,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 43.18) (xy 213.36 43.18)
+			(xy 196.85 43.18) (xy 213.36 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4826,6 +6026,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 224.79) (xy 101.6 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1993a619-2dc9-4e14-b38b-c40a2b759979")
+	)
+	(wire
+		(pts
 			(xy 111.76 44.45) (xy 111.76 45.72)
 		)
 		(stroke
@@ -4846,7 +6056,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 66.04) (xy 204.47 66.04)
+			(xy 196.85 66.04) (xy 204.47 66.04)
 		)
 		(stroke
 			(width 0)
@@ -4886,6 +6096,36 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 199.39) (xy 76.2 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e1001a6-6d20-4e53-a188-bb21e5df0e30")
+	)
+	(wire
+		(pts
+			(xy 104.14 224.79) (xy 104.14 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e31950b-420c-4175-9910-401b047577c3")
+	)
+	(wire
+		(pts
+			(xy 139.7 179.07) (xy 139.7 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23182be5-24e7-4800-bc2c-0638f591c66e")
+	)
+	(wire
+		(pts
 			(xy 365.76 132.08) (xy 367.03 132.08)
 		)
 		(stroke
@@ -4893,6 +6133,16 @@
 			(type default)
 		)
 		(uuid "244684e1-0daf-44be-bbdf-8d9ba93c1490")
+	)
+	(wire
+		(pts
+			(xy 91.44 212.09) (xy 91.44 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24569e02-2f4a-4b48-a398-6d146475f3b2")
 	)
 	(wire
 		(pts
@@ -4913,6 +6163,16 @@
 			(type default)
 		)
 		(uuid "2489618c-6223-4e47-8669-9b4f20e003fe")
+	)
+	(bus
+		(pts
+			(xy 190.5 152.4) (xy 190.5 287.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "248d91e1-2ac2-4b91-9d83-d2d05ab889ec")
 	)
 	(wire
 		(pts
@@ -4943,6 +6203,16 @@
 			(type default)
 		)
 		(uuid "260f5311-9223-4656-8c4a-f4456cee1eb3")
+	)
+	(wire
+		(pts
+			(xy 104.14 228.6) (xy 116.84 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2637afbe-baec-4f87-8c58-a72185fd32ab")
 	)
 	(wire
 		(pts
@@ -5016,13 +6286,23 @@
 	)
 	(bus
 		(pts
-			(xy 165.1 152.4) (xy 411.48 152.4)
+			(xy 165.1 152.4) (xy 190.5 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "2ad3214c-5fc6-40f2-94ac-b1baf2a82d77")
+	)
+	(wire
+		(pts
+			(xy 66.04 215.9) (xy 78.74 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e7c2b9a-6d06-44c8-8c16-4f533a68c914")
 	)
 	(wire
 		(pts
@@ -5036,6 +6316,36 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 212.09) (xy 165.1 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f8fa266-9949-486f-93e3-a3dffee90233")
+	)
+	(wire
+		(pts
+			(xy 152.4 186.69) (xy 152.4 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3093ed32-6e5c-4796-b318-34a77f021191")
+	)
+	(wire
+		(pts
+			(xy 31.75 227.33) (xy 30.48 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31c418fd-49c3-4ba3-aa9f-8d2aaaa474c5")
+	)
+	(wire
+		(pts
 			(xy 109.22 76.2) (xy 109.22 77.47)
 		)
 		(stroke
@@ -5043,6 +6353,26 @@
 			(type default)
 		)
 		(uuid "33a55fb7-7de3-4dc4-9692-0c3f36467b1b")
+	)
+	(wire
+		(pts
+			(xy 116.84 190.5) (xy 129.54 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "345c7788-2940-493d-aa0f-874f39d5aeb3")
+	)
+	(wire
+		(pts
+			(xy 66.04 203.2) (xy 78.74 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35a1ea23-39fb-42ea-9ca4-3d92bf722d6f")
 	)
 	(wire
 		(pts
@@ -5056,13 +6386,23 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 35.56) (xy 213.36 35.56)
+			(xy 196.85 35.56) (xy 213.36 35.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "37bfd6f2-44b9-4a9f-882c-a2bbe29b1ae0")
+	)
+	(wire
+		(pts
+			(xy 142.24 241.3) (xy 154.94 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38218630-887f-43e2-a62a-6530d4f392a9")
 	)
 	(wire
 		(pts
@@ -5086,6 +6426,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 199.39) (xy 91.44 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aae4736-e2d0-4834-be8b-58583ebfbc52")
+	)
+	(wire
+		(pts
 			(xy 113.03 24.13) (xy 113.03 39.37)
 		)
 		(stroke
@@ -5093,6 +6443,36 @@
 			(type default)
 		)
 		(uuid "3c30e95f-3de4-4c7a-bf58-d10a8c5a9351")
+	)
+	(wire
+		(pts
+			(xy 129.54 254) (xy 142.24 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3de396bf-5d17-4538-89d3-e77d64303384")
+	)
+	(wire
+		(pts
+			(xy 76.2 237.49) (xy 76.2 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3eb57ab4-ce81-489f-82df-a809507d2f5d")
+	)
+	(wire
+		(pts
+			(xy 116.84 212.09) (xy 116.84 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ef46f55-1546-4e98-863e-1f7d3c4f3276")
 	)
 	(wire
 		(pts
@@ -5116,6 +6496,26 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 203.2) (xy 104.14 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40145ed4-3c9f-4666-adcf-e149c294c706")
+	)
+	(wire
+		(pts
+			(xy 142.24 228.6) (xy 154.94 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41ec6651-956c-4b9d-8e89-134b65a15eb6")
+	)
+	(wire
+		(pts
 			(xy 294.64 121.92) (xy 294.64 124.46)
 		)
 		(stroke
@@ -5136,6 +6536,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 241.3) (xy 66.04 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4770e98f-978b-4d37-ad2e-f1877bbd67c1")
+	)
+	(wire
+		(pts
 			(xy 209.55 138.43) (xy 207.01 138.43)
 		)
 		(stroke
@@ -5146,7 +6556,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 50.8) (xy 213.36 50.8)
+			(xy 196.85 50.8) (xy 213.36 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5176,6 +6586,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 224.79) (xy 142.24 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cebab0e-5fe7-4554-9626-a1f2dca3b19e")
+	)
+	(wire
+		(pts
 			(xy 274.32 81.28) (xy 264.16 81.28)
 		)
 		(stroke
@@ -5186,13 +6606,33 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 63.5) (xy 213.36 63.5)
+			(xy 142.24 215.9) (xy 154.94 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e68d077-48de-4591-b5fe-19ff24ddcf02")
+	)
+	(wire
+		(pts
+			(xy 196.85 63.5) (xy 213.36 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4eecff3d-88c0-494d-bf47-261157ae8b4d")
+	)
+	(wire
+		(pts
+			(xy 104.14 212.09) (xy 104.14 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f6e3d74-49ef-4fff-89d3-fc2e43a2e2f5")
 	)
 	(wire
 		(pts
@@ -5206,13 +6646,33 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 53.34) (xy 213.36 53.34)
+			(xy 152.4 179.07) (xy 152.4 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51d12664-d133-4538-9cdf-d1bd53adf09a")
+	)
+	(wire
+		(pts
+			(xy 196.85 53.34) (xy 213.36 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5495ebf0-79f9-4252-8cf3-1de2db03e808")
+	)
+	(wire
+		(pts
+			(xy 78.74 250.19) (xy 78.74 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55a2d830-fde6-4df2-82fa-7ddfd35b1cb7")
 	)
 	(wire
 		(pts
@@ -5223,6 +6683,16 @@
 			(type default)
 		)
 		(uuid "56b47af8-2cf4-4749-a417-60235d4780f1")
+	)
+	(wire
+		(pts
+			(xy 91.44 228.6) (xy 104.14 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5794e367-44f4-4344-bbfb-48fde6730102")
 	)
 	(wire
 		(pts
@@ -5243,6 +6713,16 @@
 			(type default)
 		)
 		(uuid "5955e011-caf6-4006-8ab2-ff7e7c1c0e74")
+	)
+	(wire
+		(pts
+			(xy 78.74 199.39) (xy 78.74 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59d1e870-809c-4fbb-b44b-bbbcb29f7e19")
 	)
 	(wire
 		(pts
@@ -5276,6 +6756,26 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 179.07) (xy 101.6 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bae4462-1b63-4231-8ca6-9fc51f5e9029")
+	)
+	(wire
+		(pts
+			(xy 91.44 254) (xy 104.14 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c012270-b8ce-4ef5-b4d2-1dde2f07f0fb")
+	)
+	(wire
+		(pts
 			(xy 86.36 58.42) (xy 85.09 58.42)
 		)
 		(stroke
@@ -5283,6 +6783,16 @@
 			(type default)
 		)
 		(uuid "5c37511b-1a68-4c71-8188-b41e4fa3cb8a")
+	)
+	(wire
+		(pts
+			(xy 60.96 228.6) (xy 66.04 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5de659d2-4a62-4893-946e-e7f7cd5c287e")
 	)
 	(wire
 		(pts
@@ -5303,6 +6813,36 @@
 			(type default)
 		)
 		(uuid "63e47d6b-6dec-4fef-920d-6aaa940da1a6")
+	)
+	(wire
+		(pts
+			(xy 129.54 237.49) (xy 129.54 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63edc637-aad2-446a-b770-2f1ef25396bd")
+	)
+	(wire
+		(pts
+			(xy 88.9 179.07) (xy 88.9 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "644d6295-c338-4d5a-bd32-d87d3e38344b")
+	)
+	(wire
+		(pts
+			(xy 104.14 215.9) (xy 116.84 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6457fd08-9e59-413e-be7c-582508a51cdc")
 	)
 	(wire
 		(pts
@@ -5356,6 +6896,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 250.19) (xy 116.84 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6761baa3-687b-42e2-9c05-38598b5f5d15")
+	)
+	(wire
+		(pts
 			(xy 267.97 33.02) (xy 264.16 33.02)
 		)
 		(stroke
@@ -5363,6 +6913,86 @@
 			(type default)
 		)
 		(uuid "6999e30b-1bc3-465c-930a-b6326577e353")
+	)
+	(wire
+		(pts
+			(xy 104.14 241.3) (xy 116.84 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69b88216-9198-4080-87d8-8ea607f4e8a9")
+	)
+	(wire
+		(pts
+			(xy 66.04 250.19) (xy 66.04 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69fb0774-e1a3-4a3a-9c80-a58619fad296")
+	)
+	(wire
+		(pts
+			(xy 129.54 186.69) (xy 129.54 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a655542-875e-4e2e-b827-5fac84d056bc")
+	)
+	(wire
+		(pts
+			(xy 154.94 237.49) (xy 154.94 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6aa51746-0078-426b-8777-d20f22c2bb6c")
+	)
+	(wire
+		(pts
+			(xy 45.72 241.3) (xy 53.34 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b575e04-dd3e-4274-ac1b-06ba6104f988")
+	)
+	(wire
+		(pts
+			(xy 66.04 199.39) (xy 66.04 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c702cf6-15e3-4b35-97d2-0c2dfb1aec7c")
+	)
+	(wire
+		(pts
+			(xy 104.14 254) (xy 116.84 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c9040f4-a68a-4e90-8ddd-1d91bb806698")
+	)
+	(wire
+		(pts
+			(xy 45.72 228.6) (xy 53.34 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d3b8f26-3402-48fa-b2f7-3666ea287d11")
 	)
 	(wire
 		(pts
@@ -5376,13 +7006,23 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 40.64) (xy 213.36 40.64)
+			(xy 196.85 40.64) (xy 213.36 40.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6e37f1e3-5055-433c-ad67-a017b0a3bd62")
+	)
+	(wire
+		(pts
+			(xy 129.54 199.39) (xy 129.54 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e9916f2-bf39-4f8e-89b7-491235082fe7")
 	)
 	(wire
 		(pts
@@ -5396,6 +7036,36 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 215.9) (xy 91.44 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fb1af2b-7618-4497-b2b6-e3892e5934be")
+	)
+	(wire
+		(pts
+			(xy 66.04 237.49) (xy 66.04 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7070eb3b-68bc-498a-8258-8a15695475d7")
+	)
+	(wire
+		(pts
+			(xy 78.74 203.2) (xy 91.44 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71141f40-85ba-4d03-80cc-16c08b058cfd")
+	)
+	(wire
+		(pts
 			(xy 38.1 137.16) (xy 43.18 137.16)
 		)
 		(stroke
@@ -5403,6 +7073,26 @@
 			(type default)
 		)
 		(uuid "719502b4-7776-4555-b387-f0c7d7b5e61a")
+	)
+	(wire
+		(pts
+			(xy 116.84 199.39) (xy 116.84 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7211c453-94c6-4668-bfca-fbde261c78c1")
+	)
+	(wire
+		(pts
+			(xy 101.6 199.39) (xy 101.6 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7382e3ca-1abe-478a-aabb-cd45b2927ce7")
 	)
 	(wire
 		(pts
@@ -5426,6 +7116,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 228.6) (xy 142.24 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75fde8ce-8242-4f81-8e3b-c5e9170a335b")
+	)
+	(wire
+		(pts
 			(xy 363.22 55.88) (xy 363.22 57.15)
 		)
 		(stroke
@@ -5433,6 +7133,46 @@
 			(type default)
 		)
 		(uuid "7689f87e-7ad7-439c-b7d3-acbb649b6cd8")
+	)
+	(wire
+		(pts
+			(xy 66.04 190.5) (xy 78.74 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "769f6f0d-4c3b-48fb-b85d-5013b7a31c4a")
+	)
+	(wire
+		(pts
+			(xy 165.1 186.69) (xy 165.1 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "771ea300-7092-442e-abdb-401581660a86")
+	)
+	(wire
+		(pts
+			(xy 165.1 179.07) (xy 165.1 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "778e4180-f8a2-4aa7-abf1-ccc3485f3b78")
+	)
+	(wire
+		(pts
+			(xy 31.75 212.09) (xy 30.48 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "785ed8d0-1f9b-40ae-b768-4a85931ec200")
 	)
 	(bus
 		(pts
@@ -5466,6 +7206,56 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 224.79) (xy 88.9 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b535aa2-a252-4c31-aa49-815fd66234b9")
+	)
+	(wire
+		(pts
+			(xy 116.84 228.6) (xy 129.54 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c3da921-e218-4928-9bb7-5647077db122")
+	)
+	(wire
+		(pts
+			(xy 142.24 199.39) (xy 142.24 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c86ac59-9df0-429a-81d3-0e8e67ccbaa1")
+	)
+	(wire
+		(pts
+			(xy 66.04 241.3) (xy 78.74 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d89cdd4-ea2e-4415-8733-1e0ed5e38992")
+	)
+	(wire
+		(pts
+			(xy 91.44 186.69) (xy 91.44 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ea0b062-fcc1-4afb-b0d4-ece2f6646a3c")
+	)
+	(wire
+		(pts
 			(xy 302.26 128.27) (xy 307.34 128.27)
 		)
 		(stroke
@@ -5476,7 +7266,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 58.42) (xy 213.36 58.42)
+			(xy 196.85 58.42) (xy 213.36 58.42)
 		)
 		(stroke
 			(width 0)
@@ -5526,6 +7316,26 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 224.79) (xy 66.04 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8527d842-b106-487a-b68d-15cc727737d1")
+	)
+	(wire
+		(pts
+			(xy 78.74 186.69) (xy 78.74 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8561ea77-eda8-406e-ab2d-4f9e856fdf90")
+	)
+	(wire
+		(pts
 			(xy 46.99 44.45) (xy 46.99 45.72)
 		)
 		(stroke
@@ -5543,6 +7353,66 @@
 			(type default)
 		)
 		(uuid "878dc485-04ce-4608-9bc4-a3d9edebd43b")
+	)
+	(bus
+		(pts
+			(xy 10.16 287.02) (xy 10.16 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89e58b5d-54d4-4108-9764-fdb6bf5249bf")
+	)
+	(wire
+		(pts
+			(xy 116.84 215.9) (xy 129.54 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8be0dff4-a5e6-4515-bd49-d19c198742b1")
+	)
+	(wire
+		(pts
+			(xy 78.74 237.49) (xy 78.74 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ccf2b5a-be90-4771-93bd-8e1d8cf4d9eb")
+	)
+	(wire
+		(pts
+			(xy 152.4 212.09) (xy 152.4 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d3b7ffb-9ed4-46bb-a33a-57fd31f66159")
+	)
+	(wire
+		(pts
+			(xy 31.75 224.79) (xy 30.48 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e011d03-b1be-4bda-a729-db56ead8b30e")
+	)
+	(wire
+		(pts
+			(xy 91.44 237.49) (xy 91.44 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e204780-aa65-4aa6-bf7b-332471629470")
 	)
 	(wire
 		(pts
@@ -5563,6 +7433,26 @@
 			(type default)
 		)
 		(uuid "91ce67d8-dac9-4b6e-ae88-c887d56fac79")
+	)
+	(wire
+		(pts
+			(xy 114.3 224.79) (xy 114.3 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "922c1abf-49b4-4e2d-b9fa-806dab25eb8d")
+	)
+	(wire
+		(pts
+			(xy 139.7 224.79) (xy 139.7 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92486b3a-a6d2-42b4-93f8-23b4e9bbb647")
 	)
 	(wire
 		(pts
@@ -5596,6 +7486,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 199.39) (xy 152.4 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9441d229-ecab-4a2a-a63a-1126596a4cb3")
+	)
+	(wire
+		(pts
 			(xy 176.53 124.46) (xy 181.61 124.46)
 		)
 		(stroke
@@ -5603,6 +7503,16 @@
 			(type default)
 		)
 		(uuid "94ec2aa8-e121-4091-bacb-1f116469c18a")
+	)
+	(wire
+		(pts
+			(xy 104.14 186.69) (xy 104.14 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94f5bd8d-0ef7-412c-a816-193919946cdf")
 	)
 	(wire
 		(pts
@@ -5616,7 +7526,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 60.96) (xy 213.36 60.96)
+			(xy 196.85 60.96) (xy 213.36 60.96)
 		)
 		(stroke
 			(width 0)
@@ -5626,13 +7536,33 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 33.02) (xy 213.36 33.02)
+			(xy 104.14 199.39) (xy 104.14 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9723c6b1-755b-401f-bb16-7a07212a0958")
+	)
+	(wire
+		(pts
+			(xy 196.85 33.02) (xy 213.36 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "974a97ad-00f9-422e-ad6c-6de72b84492c")
+	)
+	(wire
+		(pts
+			(xy 139.7 237.49) (xy 139.7 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9769227b-9017-43d7-a311-86b71e8f2018")
 	)
 	(wire
 		(pts
@@ -5646,13 +7576,43 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 38.1) (xy 213.36 38.1)
+			(xy 129.54 190.5) (xy 142.24 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98446578-d6d4-44a3-9031-0c98ab52ced0")
+	)
+	(wire
+		(pts
+			(xy 196.85 38.1) (xy 213.36 38.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9845f2dd-b04d-44e1-bae4-d2807127a13f")
+	)
+	(wire
+		(pts
+			(xy 116.84 241.3) (xy 129.54 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98635d1e-f125-408f-ade6-1d2a920ef5f9")
+	)
+	(wire
+		(pts
+			(xy 91.44 215.9) (xy 104.14 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "986b6a3d-d99a-4f7f-90a8-eb7f7418ae80")
 	)
 	(wire
 		(pts
@@ -5666,6 +7626,26 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 212.09) (xy 139.7 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "989fa9b9-d9ec-4042-8867-ecf30fc381c4")
+	)
+	(wire
+		(pts
+			(xy 76.2 212.09) (xy 76.2 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98f3ade8-e322-41a5-8508-9550c1280819")
+	)
+	(wire
+		(pts
 			(xy 261.62 134.62) (xy 261.62 132.08)
 		)
 		(stroke
@@ -5673,6 +7653,36 @@
 			(type default)
 		)
 		(uuid "994607f6-1aac-4277-b7a8-e229038ff5f3")
+	)
+	(wire
+		(pts
+			(xy 127 186.69) (xy 127 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99ce3cb9-61d3-4278-b669-200ad2f4235e")
+	)
+	(wire
+		(pts
+			(xy 116.84 237.49) (xy 116.84 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ac620b9-ebd4-4738-b685-20dadcd78f6f")
+	)
+	(wire
+		(pts
+			(xy 129.54 241.3) (xy 142.24 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9acbad62-43b3-43e9-8b03-7a9a37a295ce")
 	)
 	(wire
 		(pts
@@ -5686,6 +7696,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 237.49) (xy 88.9 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d0284ad-d4c0-434b-82d8-03a27c8c7b54")
+	)
+	(wire
+		(pts
 			(xy 363.22 66.04) (xy 375.92 66.04)
 		)
 		(stroke
@@ -5693,6 +7713,26 @@
 			(type default)
 		)
 		(uuid "9e7a1495-b2d2-4ef4-b795-cb518fe49d6e")
+	)
+	(wire
+		(pts
+			(xy 101.6 212.09) (xy 101.6 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f00478d-52fc-46b9-820c-fff48f6a5757")
+	)
+	(wire
+		(pts
+			(xy 88.9 186.69) (xy 88.9 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f290670-0fd7-42d9-ae96-8360cf903e6f")
 	)
 	(wire
 		(pts
@@ -5713,6 +7753,66 @@
 			(type default)
 		)
 		(uuid "a07850d3-7194-41e0-a2ea-9aa77d43bfd6")
+	)
+	(wire
+		(pts
+			(xy 127 199.39) (xy 127 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0b55fe0-66b7-4a63-8f47-89f3b5fd5393")
+	)
+	(wire
+		(pts
+			(xy 142.24 190.5) (xy 154.94 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a290b7c5-a4d7-42b0-a634-a39ab434aedd")
+	)
+	(wire
+		(pts
+			(xy 116.84 203.2) (xy 129.54 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2c773f2-82c1-4c78-8519-c433d2a8cf3c")
+	)
+	(wire
+		(pts
+			(xy 60.96 190.5) (xy 66.04 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3786f64-4514-419d-b7d4-375223ad81a7")
+	)
+	(wire
+		(pts
+			(xy 31.75 214.63) (xy 30.48 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a37d4590-0d2d-4fdb-ab54-f83bea437659")
+	)
+	(wire
+		(pts
+			(xy 101.6 186.69) (xy 101.6 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a424b7a7-8930-4382-a02f-8c26edba04e5")
 	)
 	(wire
 		(pts
@@ -5743,6 +7843,36 @@
 			(type default)
 		)
 		(uuid "a761b976-7d87-43af-b498-97f59d89b4fc")
+	)
+	(bus
+		(pts
+			(xy 190.5 287.02) (xy 10.16 287.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7c9b4a9-7bd6-4299-a0e9-cc92aca48986")
+	)
+	(wire
+		(pts
+			(xy 154.94 199.39) (xy 154.94 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8741bc1-ecc9-4b19-9c51-76957f9e43d9")
+	)
+	(wire
+		(pts
+			(xy 116.84 254) (xy 129.54 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8bb3c12-3edc-458b-9801-5b5088fb347d")
 	)
 	(wire
 		(pts
@@ -5786,6 +7916,26 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 212.09) (xy 142.24 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af1f57a7-4e8c-4445-b45c-1f8c83df3846")
+	)
+	(wire
+		(pts
+			(xy 66.04 228.6) (xy 78.74 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afcc6660-e43f-4413-8348-b5cbabb19ac8")
+	)
+	(wire
+		(pts
 			(xy 375.92 63.5) (xy 375.92 66.04)
 		)
 		(stroke
@@ -5806,6 +7956,26 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 190.5) (xy 53.34 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3ea19cc-6a4a-4209-bdcf-139cb032c448")
+	)
+	(wire
+		(pts
+			(xy 66.04 254) (xy 78.74 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b53e8c53-48be-4691-83ca-ef343a7d9318")
+	)
+	(wire
+		(pts
 			(xy 383.54 55.88) (xy 375.92 55.88)
 		)
 		(stroke
@@ -5813,6 +7983,16 @@
 			(type default)
 		)
 		(uuid "b7a00adf-8cd8-46ca-842a-f50dff43c7ba")
+	)
+	(wire
+		(pts
+			(xy 154.94 250.19) (xy 154.94 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7e3a843-cace-4173-9f55-adab968955b3")
 	)
 	(wire
 		(pts
@@ -5843,6 +8023,66 @@
 			(type default)
 		)
 		(uuid "bc571f34-6e8a-44fd-abf5-be5319b71f71")
+	)
+	(wire
+		(pts
+			(xy 154.94 224.79) (xy 154.94 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcc2959e-80a0-4f20-9401-dbaa6a0fdfea")
+	)
+	(wire
+		(pts
+			(xy 129.54 212.09) (xy 129.54 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd64be72-7d28-43b2-8402-0ee8870629b5")
+	)
+	(wire
+		(pts
+			(xy 78.74 254) (xy 91.44 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be3cfd9f-f719-41c4-a12a-0efae1fba040")
+	)
+	(wire
+		(pts
+			(xy 76.2 186.69) (xy 76.2 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be878979-eefa-4810-beb3-1f0ac9a5c142")
+	)
+	(wire
+		(pts
+			(xy 91.44 190.5) (xy 104.14 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0930929-7d3c-44bb-9d16-e14eef462667")
+	)
+	(wire
+		(pts
+			(xy 139.7 199.39) (xy 139.7 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1b1b013-7f74-44d3-9c0a-d9664475792f")
 	)
 	(wire
 		(pts
@@ -5886,6 +8126,36 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 190.5) (xy 91.44 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c78a6831-76b6-4619-95a5-0975ce0fcd87")
+	)
+	(wire
+		(pts
+			(xy 154.94 212.09) (xy 154.94 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c976cb6d-cb1b-49fc-8f5e-83c5c0c0ca7a")
+	)
+	(wire
+		(pts
+			(xy 45.72 203.2) (xy 53.34 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9d5dbe4-b6c3-4810-a7b4-ced37965b4a8")
+	)
+	(wire
+		(pts
 			(xy 318.77 128.27) (xy 323.85 128.27)
 		)
 		(stroke
@@ -5906,6 +8176,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 224.79) (xy 76.2 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca5d8197-faaa-483a-b235-046676ee9d33")
+	)
+	(wire
+		(pts
 			(xy 55.88 24.13) (xy 48.26 24.13)
 		)
 		(stroke
@@ -5913,6 +8193,36 @@
 			(type default)
 		)
 		(uuid "ca7891a0-7a9d-4952-860e-9593e8e19192")
+	)
+	(wire
+		(pts
+			(xy 142.24 254) (xy 154.94 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cacc3a1e-11f6-4d34-af21-f647207a941f")
+	)
+	(wire
+		(pts
+			(xy 104.14 190.5) (xy 116.84 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cad45843-57dd-4206-bb19-62a08ca3e595")
+	)
+	(bus
+		(pts
+			(xy 190.5 152.4) (xy 411.48 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb0364b9-422b-4a39-9e39-7e10dd6e0c6b")
 	)
 	(wire
 		(pts
@@ -5956,6 +8266,36 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 250.19) (xy 142.24 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d225cdc1-255d-4e61-8245-62527d508ae2")
+	)
+	(wire
+		(pts
+			(xy 152.4 224.79) (xy 152.4 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2472ca1-eca1-4593-a074-09575bdb5e32")
+	)
+	(wire
+		(pts
+			(xy 142.24 203.2) (xy 154.94 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2c98047-b308-4516-9ff7-8d6aca7f8294")
+	)
+	(wire
+		(pts
 			(xy 228.6 134.62) (xy 228.6 132.08)
 		)
 		(stroke
@@ -5966,6 +8306,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 241.3) (xy 91.44 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d39ab53e-3b02-4e54-9c89-3fc1dd740dcc")
+	)
+	(wire
+		(pts
 			(xy 278.13 134.62) (xy 278.13 132.08)
 		)
 		(stroke
@@ -5973,6 +8323,36 @@
 			(type default)
 		)
 		(uuid "d3f488e1-e8c6-46d0-bd27-8d3cd11751e5")
+	)
+	(wire
+		(pts
+			(xy 91.44 241.3) (xy 104.14 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3ff9571-1660-43ad-a46a-1b2086b8949f")
+	)
+	(wire
+		(pts
+			(xy 66.04 186.69) (xy 66.04 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d410e817-01c9-420d-bfc7-468fa94e09e5")
+	)
+	(wire
+		(pts
+			(xy 165.1 237.49) (xy 165.1 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4232aba-ad48-44d4-bc61-8d6c83e35d8d")
 	)
 	(wire
 		(pts
@@ -6006,13 +8386,53 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 45.72) (xy 213.36 45.72)
+			(xy 196.85 45.72) (xy 213.36 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "da4a8eb9-0ff5-4fb7-b8aa-1b1cfaadc52e")
+	)
+	(wire
+		(pts
+			(xy 45.72 215.9) (xy 53.34 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dae1a9a1-7cd0-4dbc-aaba-fd42797f1014")
+	)
+	(wire
+		(pts
+			(xy 31.75 207.01) (xy 30.48 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db6af359-ec7f-4fec-aef7-4eeaadb26607")
+	)
+	(wire
+		(pts
+			(xy 31.75 232.41) (xy 30.48 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc925a80-105c-4a09-b81e-12f4dcbeac03")
+	)
+	(wire
+		(pts
+			(xy 60.96 254) (xy 66.04 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dca36f33-e5dc-4a7c-8b74-ad9548dac8bb")
 	)
 	(wire
 		(pts
@@ -6066,6 +8486,26 @@
 	)
 	(wire
 		(pts
+			(xy 127 179.07) (xy 127 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3d110f3-bb67-4994-91b3-311d92183d82")
+	)
+	(wire
+		(pts
+			(xy 127 237.49) (xy 127 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3d643b5-a7fc-489a-a335-d2d09e494a96")
+	)
+	(wire
+		(pts
 			(xy 109.22 68.58) (xy 125.73 68.58)
 		)
 		(stroke
@@ -6076,6 +8516,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 212.09) (xy 88.9 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6aad8c0-c46f-4210-9836-32fd21a75496")
+	)
+	(wire
+		(pts
 			(xy 219.71 128.27) (xy 224.79 128.27)
 		)
 		(stroke
@@ -6083,6 +8533,16 @@
 			(type default)
 		)
 		(uuid "e6f1f31f-6a74-40ca-827c-5a56381ba891")
+	)
+	(wire
+		(pts
+			(xy 91.44 224.79) (xy 91.44 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e71ee144-9d2f-4cfd-b796-504e041a038e")
 	)
 	(bus
 		(pts
@@ -6103,6 +8563,26 @@
 			(type default)
 		)
 		(uuid "e7aaf966-f121-4e93-905e-e703b7469523")
+	)
+	(wire
+		(pts
+			(xy 78.74 212.09) (xy 78.74 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8f73e90-442d-4df7-941d-59e9be6da11c")
+	)
+	(wire
+		(pts
+			(xy 76.2 179.07) (xy 76.2 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e91a74f7-eb08-469e-9372-f0da30198a06")
 	)
 	(wire
 		(pts
@@ -6136,6 +8616,56 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 203.2) (xy 142.24 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed229bc2-0f59-4c34-862b-8608a5d21e49")
+	)
+	(wire
+		(pts
+			(xy 129.54 224.79) (xy 129.54 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed622f2c-40f0-4000-a494-f55417f1884a")
+	)
+	(wire
+		(pts
+			(xy 45.72 254) (xy 53.34 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef41bbec-11ec-4388-82f1-b950ceaa2379")
+	)
+	(wire
+		(pts
+			(xy 66.04 212.09) (xy 66.04 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f36a724d-bd17-4ff4-975e-e4b6b4654922")
+	)
+	(wire
+		(pts
+			(xy 114.3 179.07) (xy 114.3 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f53a82f6-1e35-4e6e-a764-daf9ce8f6429")
+	)
+	(wire
+		(pts
 			(xy 375.92 55.88) (xy 363.22 55.88)
 		)
 		(stroke
@@ -6156,6 +8686,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 229.87) (xy 30.48 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6775ed9-521f-4b91-8385-0b810c101a21")
+	)
+	(wire
+		(pts
 			(xy 46.99 53.34) (xy 46.99 55.88)
 		)
 		(stroke
@@ -6163,6 +8703,26 @@
 			(type default)
 		)
 		(uuid "f677e05a-f889-4e77-bccf-d95ca2661ce2")
+	)
+	(wire
+		(pts
+			(xy 142.24 186.69) (xy 142.24 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7c21637-b7a8-4095-8073-dc205f3085be")
+	)
+	(wire
+		(pts
+			(xy 139.7 186.69) (xy 139.7 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8fb9e41-202a-4316-ac08-063dcd18b102")
 	)
 	(wire
 		(pts
@@ -6186,6 +8746,46 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 224.79) (xy 116.84 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fce7aec9-ed6d-4d83-ab5c-06902f455161")
+	)
+	(wire
+		(pts
+			(xy 129.54 215.9) (xy 142.24 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd6953fb-5e09-43b6-9b6f-d16171bde3ba")
+	)
+	(wire
+		(pts
+			(xy 127 212.09) (xy 127 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd7e27b8-2f3c-4771-9b0f-ac426ec795dd")
+	)
+	(wire
+		(pts
+			(xy 165.1 199.39) (xy 165.1 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fde443aa-b21e-4cde-967c-70b6d6b43090")
+	)
+	(wire
+		(pts
 			(xy 261.62 121.92) (xy 261.62 124.46)
 		)
 		(stroke
@@ -6203,6 +8803,26 @@
 			(justify right bottom)
 		)
 		(uuid "03f8ec12-627d-4934-b294-13f6a9d29192")
+	)
+	(label "C7"
+		(at 196.85 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "04f75cbc-fa67-402e-b8cc-edbf51ee2def")
+	)
+	(label "R5"
+		(at 31.75 214.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "079067b1-c5f4-4ad3-831a-d5bfcbf41a1e")
 	)
 	(label "hp_SW1_b"
 		(at 66.04 130.81 0)
@@ -6234,6 +8854,16 @@
 		)
 		(uuid "0b4334f9-8c11-4678-b9de-f258fe7608b5")
 	)
+	(label "R4"
+		(at 31.75 212.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0b4c86d0-d61a-42aa-a28e-bd70e79e23cf")
+	)
 	(label "L_out"
 		(at 74.93 85.09 0)
 		(effects
@@ -6264,6 +8894,26 @@
 		)
 		(uuid "105adbe4-e52e-441a-8ce0-a1625e825370")
 	)
+	(label "R2"
+		(at 196.85 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "159915a6-36a1-46fd-ab69-4584556f80bb")
+	)
+	(label "C7"
+		(at 165.1 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "15aa34bb-0be3-4790-95ae-79cad08dbd7b")
+	)
 	(label "POT6"
 		(at 302.26 128.27 0)
 		(effects
@@ -6273,6 +8923,26 @@
 			(justify left bottom)
 		)
 		(uuid "1644294a-67ef-48c9-9496-c6ee8f1b6997")
+	)
+	(label "R1"
+		(at 196.85 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "194cb48e-b5f2-41a4-8d40-d334ca4bf2d1")
+	)
+	(label "C5"
+		(at 196.85 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d4c8068-8267-499d-b8ac-60fb11028a61")
 	)
 	(label "R_out"
 		(at 38.1 132.08 0)
@@ -6284,6 +8954,16 @@
 		)
 		(uuid "1fe5941a-b077-45ca-8b25-39fed30acc9d")
 	)
+	(label "C4"
+		(at 196.85 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "20f2735d-5143-4bfb-a451-0ef09bad14f3")
+	)
 	(label "POT7"
 		(at 267.97 55.88 0)
 		(effects
@@ -6293,6 +8973,26 @@
 			(justify left bottom)
 		)
 		(uuid "27e78287-d4df-4e60-9251-2211a710021b")
+	)
+	(label "C6"
+		(at 196.85 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2992bd42-addf-4748-b0ea-6426761b9dce")
+	)
+	(label "R0"
+		(at 196.85 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2b2a24ce-baf6-4b73-ad3a-b16e51300b8e")
 	)
 	(label "POT1"
 		(at 267.97 71.12 0)
@@ -6314,6 +9014,46 @@
 		)
 		(uuid "2d1d135b-3881-45ea-b523-6ad20dc8825e")
 	)
+	(label "R2"
+		(at 45.72 215.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2d719eff-4feb-4d66-8d50-3f59f507868c")
+	)
+	(label "C3"
+		(at 114.3 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "34eee697-30e4-46ad-b9b0-2142d3f812b3")
+	)
+	(label "C7"
+		(at 31.75 234.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "37e434a9-04c1-4c98-b6da-5003e45243b0")
+	)
+	(label "C1"
+		(at 196.85 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "39e8ae1c-1977-4ba8-8fd1-8135ab23dd1e")
+	)
 	(label "Y"
 		(at 391.16 135.89 0)
 		(effects
@@ -6323,6 +9063,46 @@
 			(justify left bottom)
 		)
 		(uuid "3a6891d7-6df6-4c86-a796-815ccd6b3e73")
+	)
+	(label "C1"
+		(at 88.9 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "474832e3-a2a3-44b1-b693-4303af52d691")
+	)
+	(label "C0"
+		(at 31.75 217.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a3a1dcf-b31d-44c5-9a89-2ac65917827e")
+	)
+	(label "C4"
+		(at 127 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ca9b35c-36af-492f-80cb-bfb9f9b84502")
+	)
+	(label "C0"
+		(at 76.2 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4d9a146e-8390-4ce8-bb4e-47eee9d7c3bb")
 	)
 	(label "POT3"
 		(at 252.73 128.27 0)
@@ -6354,6 +9134,16 @@
 		)
 		(uuid "57a261c9-e2d6-48ec-b258-4f770299c013")
 	)
+	(label "R5"
+		(at 196.85 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "57ade876-89ba-4fce-90ca-e38e91fb0018")
+	)
 	(label "POT1"
 		(at 219.71 128.27 0)
 		(effects
@@ -6384,6 +9174,16 @@
 		)
 		(uuid "5edf60ec-15ed-462f-baac-d026eff640f7")
 	)
+	(label "R3"
+		(at 45.72 228.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5fdac44b-8e79-4a2f-ad2d-47ba38b56bcb")
+	)
 	(label "AOL"
 		(at 48.26 19.05 0)
 		(effects
@@ -6404,6 +9204,16 @@
 		)
 		(uuid "6ca74273-4245-494c-85a1-aeb0972f8007")
 	)
+	(label "C3"
+		(at 31.75 224.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6df00575-da4a-48f2-b3a8-b5d8614b5b34")
+	)
 	(label "POT6"
 		(at 267.97 58.42 0)
 		(effects
@@ -6413,6 +9223,26 @@
 			(justify left bottom)
 		)
 		(uuid "74df4b66-5f89-4b91-8a73-6e22cbcf4cb9")
+	)
+	(label "R3"
+		(at 196.85 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "75c21708-1a94-4e5d-b432-71348b3442f0")
+	)
+	(label "C2"
+		(at 101.6 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "75dd3404-c755-4229-9750-18c591f241b9")
 	)
 	(label "POT5"
 		(at 285.75 128.27 0)
@@ -6424,6 +9254,36 @@
 		)
 		(uuid "7fc69c41-6260-4744-a286-735e89f8372f")
 	)
+	(label "R1"
+		(at 45.72 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "86c4501b-0288-4c42-8cf3-748d9db1465c")
+	)
+	(label "R1"
+		(at 31.75 204.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "87d9a180-3b9a-4b04-a365-d12eaeb64646")
+	)
+	(label "R0"
+		(at 31.75 201.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8d11a18f-ea64-4a1e-9216-8b86cc714516")
+	)
 	(label "hp_SW2_b"
 		(at 125.73 93.98 0)
 		(effects
@@ -6433,6 +9293,26 @@
 			(justify left bottom)
 		)
 		(uuid "90022b14-6f64-43c7-a6f6-e011da3f0a49")
+	)
+	(label "C1"
+		(at 31.75 219.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "90fa5e28-795d-40ec-a0fa-f8dbe2333089")
+	)
+	(label "C4"
+		(at 31.75 227.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a2833b5-7c62-45d6-8ca3-2a97b5b53cb1")
 	)
 	(label "SDA"
 		(at 176.53 129.54 0)
@@ -6464,6 +9344,16 @@
 		)
 		(uuid "a2f225bc-7d9f-43e7-b5ee-b59e96439b59")
 	)
+	(label "R5"
+		(at 45.72 254 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a5edcb7a-094f-4b73-ba11-8031df8ed5e7")
+	)
 	(label "AOR"
 		(at 208.28 78.74 180)
 		(effects
@@ -6473,6 +9363,26 @@
 			(justify right bottom)
 		)
 		(uuid "ab40d2d3-64a0-4887-b8e9-971ba6eeaa3c")
+	)
+	(label "R4"
+		(at 196.85 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae68dc38-8a0b-416a-bafd-f592896d62b8")
+	)
+	(label "C0"
+		(at 196.85 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b1281dfd-2282-4564-bcc6-a02a72517839")
 	)
 	(label "POT4"
 		(at 267.97 63.5 0)
@@ -6484,6 +9394,26 @@
 		)
 		(uuid "b69bc11d-3fbe-415e-a7dc-694d268c881c")
 	)
+	(label "C3"
+		(at 196.85 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b84af9c1-c66d-488b-a841-a3fa83b62b62")
+	)
+	(label "R4"
+		(at 45.72 241.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b87c43d0-8ad9-47e7-a0d5-9d0d56d87871")
+	)
 	(label "POT4"
 		(at 269.24 128.27 0)
 		(effects
@@ -6493,6 +9423,36 @@
 			(justify left bottom)
 		)
 		(uuid "bbc7c532-3ff9-4d67-9791-48d9d92573a7")
+	)
+	(label "C6"
+		(at 152.4 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c120ad8a-7097-4829-ba07-8e8c46abff26")
+	)
+	(label "C5"
+		(at 139.7 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c94c37d0-c797-499d-9f5e-d14a82406db8")
+	)
+	(label "R3"
+		(at 31.75 209.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d2063053-4b78-4fee-bc0c-d1fe6b1f8816")
 	)
 	(label "POT2"
 		(at 267.97 68.58 0)
@@ -6524,6 +9484,16 @@
 		)
 		(uuid "de633a61-969d-42a6-8de9-0414b9a63d79")
 	)
+	(label "R0"
+		(at 45.72 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "deb48bff-e8db-4ff9-8902-a010def8fdac")
+	)
 	(label "SCL"
 		(at 209.55 66.04 0)
 		(effects
@@ -6554,6 +9524,16 @@
 		)
 		(uuid "e350ba4e-b793-4f9d-9b50-3d37fb2c0b0d")
 	)
+	(label "R2"
+		(at 31.75 207.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e42f90a6-0e2d-4be9-ace7-e1c7413f3b3b")
+	)
 	(label "X"
 		(at 267.97 78.74 0)
 		(effects
@@ -6564,6 +9544,26 @@
 		)
 		(uuid "e8a474a3-6dd0-4bdb-8b03-c7ae3de51219")
 	)
+	(label "C6"
+		(at 31.75 232.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e8fc189e-a6fc-4f8b-a68c-3cc92d60d4fe")
+	)
+	(label "C2"
+		(at 196.85 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ee6f5d84-586f-44c6-a466-332c67af9b41")
+	)
 	(label "AOL"
 		(at 208.28 76.2 180)
 		(effects
@@ -6573,6 +9573,26 @@
 			(justify right bottom)
 		)
 		(uuid "f1d75a50-5bc5-412c-b560-5f735d30c9f2")
+	)
+	(label "C5"
+		(at 31.75 229.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f2a33578-7f50-4071-b3a9-6ee3085d277d")
+	)
+	(label "C2"
+		(at 31.75 222.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f2dab00b-6ed3-4ac1-bf7c-f4054ba5b685")
 	)
 	(label "SW1"
 		(at 267.97 73.66 0)
@@ -6768,6 +9788,92 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 147.32 212.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "086eab6b-9b6e-4d03-a37c-aac33611235f")
+		(property "Reference" "Gb3"
+			(at 147.32 207.518 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 147.32 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 147.32 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 147.32 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d2d60990-43d7-4d90-937b-6ced3c01cb69")
+		)
+		(pin "4"
+			(uuid "072339a5-1587-47ed-b04b-38c513ac6448")
+		)
+		(pin "1"
+			(uuid "fb70a947-9000-4cb5-a451-8e8853b49f3c")
+		)
+		(pin "3"
+			(uuid "624f94d7-f36a-4b1f-8a9e-124912e7905e")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Gb3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 327.66 121.92 0)
 		(mirror y)
@@ -6841,6 +9947,265 @@
 			(project "digital_synth"
 				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
 					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 96.52 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0b9af539-93d3-4670-ba47-0dc844e40bf0")
+		(property "Reference" "Gb4"
+			(at 96.52 194.818 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 96.52 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 96.52 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 96.52 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2fbdd0a0-42ba-43c1-b06b-c4ee9efda4ca")
+		)
+		(pin "4"
+			(uuid "37b8b536-8e5c-4a91-8646-65701c3f6962")
+		)
+		(pin "1"
+			(uuid "25679f8c-d16b-4bf4-af6a-e765527baf18")
+		)
+		(pin "3"
+			(uuid "b90de05b-9b97-4bca-9904-071570753f41")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Gb4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 96.52 237.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e085ec9-3731-4d46-a297-ad00571dc176")
+		(property "Reference" "Gb2"
+			(at 96.52 232.918 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1588)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 96.52 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 96.52 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 96.52 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1cf30e15-80eb-4ea3-9038-757393dc7f42")
+		)
+		(pin "4"
+			(uuid "3f6aae60-5429-4ab4-a27c-ff6a32374426")
+		)
+		(pin "1"
+			(uuid "1371aad7-05b2-4a93-b289-5af45e60abad")
+		)
+		(pin "3"
+			(uuid "0ab96b46-d531-4455-bb2e-9297734e3897")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Gb2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 71.12 212.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1238d8d4-3d80-479b-89f9-c244372efead")
+		(property "Reference" "C3"
+			(at 71.12 207.518 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 71.12 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 71.12 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 71.12 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2f774862-c306-4cb8-a5a6-1e1db2cbc5cd")
+		)
+		(pin "4"
+			(uuid "4fbe4d0f-583d-45e9-8abb-20e2b5f67bfc")
+		)
+		(pin "1"
+			(uuid "6f4f9536-eb93-4bb3-8b21-0f300cc3bdef")
+		)
+		(pin "3"
+			(uuid "eac6a0ac-da08-4101-829e-acd06c37f92a")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -7026,6 +10391,92 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 147.32 237.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "17f2a2ee-feae-4f5d-8bac-7de06e15f929")
+		(property "Reference" "D1"
+			(at 147.32 232.918 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 147.32 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 147.32 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 147.32 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "715ee505-4740-4f6b-a3c8-1c677b4f4a08")
+		)
+		(pin "4"
+			(uuid "aa616a9c-fa76-4961-9126-2f269cdd7371")
+		)
+		(pin "1"
+			(uuid "754df2ee-d24b-440a-bd54-aabae52eae33")
+		)
+		(pin "3"
+			(uuid "fcc89424-b6a2-4ffc-be9b-2d561d034e70")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 111.76 49.53 180)
 		(unit 1)
@@ -7101,6 +10552,350 @@
 			(project "digital_synth"
 				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
 					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 83.82 224.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1fd0251f-4504-4555-9139-ffd8d24b420e")
+		(property "Reference" "Eb2"
+			(at 83.82 220.218 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 83.82 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 83.82 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 83.82 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "27c1adaa-2449-4169-9339-176b59f1d66e")
+		)
+		(pin "4"
+			(uuid "652de76d-a990-4b1c-a963-6485cd9b0486")
+		)
+		(pin "1"
+			(uuid "b837ecf8-6ad5-409e-99f3-82f23ce00980")
+		)
+		(pin "3"
+			(uuid "04244497-b771-46d4-86f6-c3cf48967673")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Eb2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 96.52 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "210bee77-87a6-402b-a059-73d14972825a")
+		(property "Reference" "NC"
+			(at 96.52 182.118 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 96.52 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 96.52 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 96.52 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4a66e80f-1512-4da9-af2d-76f3b0381a7e")
+		)
+		(pin "4"
+			(uuid "5baa848f-0ead-465d-b7b1-1ea1157a45c4")
+		)
+		(pin "1"
+			(uuid "d40abf76-b5cd-439d-af23-719059d98195")
+		)
+		(pin "3"
+			(uuid "c1efa7e1-92c0-495c-b0f6-1605149503b5")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "NC")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 121.92 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "24623a27-3e01-4d84-86eb-e983816d134b")
+		(property "Reference" "Ab1"
+			(at 121.92 245.618 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 121.92 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 121.92 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 121.92 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0a69fedc-4a17-4d6e-8cc8-6a4dead9dc5d")
+		)
+		(pin "4"
+			(uuid "8b2fb437-3d54-4929-9442-01030acff09c")
+		)
+		(pin "1"
+			(uuid "66d2557a-de4c-4e61-9256-c5fdb910e126")
+		)
+		(pin "3"
+			(uuid "fe3ece82-5230-4dc3-bff1-a39d3fcdfea6")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Ab1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 134.62 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "29d35874-728a-4f29-8393-23206ada80a1")
+		(property "Reference" "Eb3"
+			(at 134.62 194.818 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 134.62 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 134.62 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 134.62 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e5a34a7c-d7e0-43ca-81df-567536f660bf")
+		)
+		(pin "4"
+			(uuid "7b0ad997-057e-45af-a373-4a4075a38fb2")
+		)
+		(pin "1"
+			(uuid "e4632b34-6119-411c-b624-f59084555a72")
+		)
+		(pin "3"
+			(uuid "226207ef-bd28-4ba3-9c9a-137096731140")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Eb3")
 					(unit 1)
 				)
 			)
@@ -7355,6 +11150,92 @@
 			(project "digital_synth"
 				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 83.82 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "36dee8f0-5774-4944-89e9-797c57af4a9b")
+		(property "Reference" "G4"
+			(at 83.82 194.818 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 83.82 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 83.82 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 83.82 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1d1820b8-f86a-4640-b5b6-05e056004346")
+		)
+		(pin "4"
+			(uuid "1fc13b46-4079-4517-9d2c-9d83052f6f09")
+		)
+		(pin "1"
+			(uuid "db669920-795f-47a1-ac45-9724d5e623fc")
+		)
+		(pin "3"
+			(uuid "f53ca21d-a1f5-4209-bcdd-0515601b914f")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "G4")
 					(unit 1)
 				)
 			)
@@ -7713,6 +11594,178 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 160.02 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3d65f091-210a-4f8c-be80-f59d844ddff6")
+		(property "Reference" "F1"
+			(at 160.02 245.618 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 160.02 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 160.02 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 160.02 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "95524358-8bc8-469a-9441-eea371d1b04a")
+		)
+		(pin "4"
+			(uuid "52c67b47-5319-41d5-b08a-5e6990f40a43")
+		)
+		(pin "1"
+			(uuid "6444e84a-a873-461b-a7e7-96b56f7c0b9e")
+		)
+		(pin "3"
+			(uuid "c925d3ff-b892-4197-92c9-f11f7c82465e")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 71.12 224.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3dad344e-1640-49b3-b776-59c88c5ad538")
+		(property "Reference" "E2"
+			(at 71.12 220.218 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 71.12 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 71.12 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 71.12 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7a69e855-c4ac-468e-846a-e278302e9d3b")
+		)
+		(pin "4"
+			(uuid "1788996a-5822-4584-b2d2-74ffe6ed9691")
+		)
+		(pin "1"
+			(uuid "2b8493af-0fea-4af7-95ad-52f231e0238d")
+		)
+		(pin "3"
+			(uuid "da26a7f3-956a-41c2-bcd8-5a590877e5f6")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "E2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 278.13 128.27 0)
 		(mirror y)
@@ -7909,6 +11962,178 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 83.82 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "42de85d5-6eec-4f2e-9328-cdaf1bdd3861")
+		(property "Reference" "B1"
+			(at 83.82 245.618 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 83.82 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 83.82 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 83.82 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "da7b6f5d-2d85-4e4e-93d2-767dd9b5f21a")
+		)
+		(pin "4"
+			(uuid "e4795043-c8ce-47cd-b30c-225955c93716")
+		)
+		(pin "1"
+			(uuid "47c864fa-a0b2-4d94-b40a-49d22f7a0477")
+		)
+		(pin "3"
+			(uuid "183e7b45-9571-4b69-a54a-9bd6e79a3e82")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "B1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 109.22 224.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "42f24a86-3035-41ff-a751-37a19906a879")
+		(property "Reference" "Db2"
+			(at 109.22 220.218 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 109.22 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 109.22 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 109.22 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3513a5fc-1411-441d-bb94-0525972d4058")
+		)
+		(pin "4"
+			(uuid "371ec416-14f8-4370-9732-b310fc265b6f")
+		)
+		(pin "1"
+			(uuid "e904e338-7ea6-40c0-9bde-1309e6c67e12")
+		)
+		(pin "3"
+			(uuid "c20eae44-c06e-4c27-bf6b-53b7158648f3")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Db2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 358.14 120.65 0)
 		(mirror x)
@@ -7981,6 +12206,436 @@
 			(project "digital_synth"
 				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
 					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 147.32 224.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "44328e1e-c926-49ea-a02f-847dc82f4532")
+		(property "Reference" "Bb2"
+			(at 147.32 220.218 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 147.32 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 147.32 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 147.32 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a3b837a0-ca67-42b9-a6a8-86cba3bffe0c")
+		)
+		(pin "4"
+			(uuid "4f216cc4-5b44-489a-bfcf-6c53192d5727")
+		)
+		(pin "1"
+			(uuid "0df15455-f2d2-44d4-9ae9-be542e0b0bfc")
+		)
+		(pin "3"
+			(uuid "cb7e7ce1-5011-46df-a91b-9f4fc0506771")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Bb2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 121.92 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "472d0d5c-478c-459b-bd83-272978c9ffb8")
+		(property "Reference" "E3"
+			(at 121.92 194.818 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 121.92 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 121.92 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 121.92 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7a8a87b4-9f01-4410-ae2f-f558c30db27d")
+		)
+		(pin "4"
+			(uuid "fa727ebf-6546-4fd9-97fa-8dd65099d16d")
+		)
+		(pin "1"
+			(uuid "043f08ad-c180-44f7-9c62-36024d3855a5")
+		)
+		(pin "3"
+			(uuid "64038a34-8380-4907-aaa4-8783863b5454")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "E3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 160.02 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "48bc75e5-e747-4700-87c9-3a37fcc24893")
+		(property "Reference" "Db3"
+			(at 160.02 194.818 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 160.02 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 160.02 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 160.02 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "099ff2ab-5619-4f00-b9b6-5de83bbafaa6")
+		)
+		(pin "4"
+			(uuid "a2ca99f5-be32-4909-9ade-443569ede2e8")
+		)
+		(pin "1"
+			(uuid "b2749920-00e1-4a5d-a108-4e7eb73b22a0")
+		)
+		(pin "3"
+			(uuid "5e2775da-2e93-4bb7-b35c-a81ba368163d")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Db3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 109.22 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4a22e90c-9dfe-45b3-867c-e32dc4e40642")
+		(property "Reference" "A1"
+			(at 109.22 245.618 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 109.22 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 109.22 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 109.22 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1cbb4461-1445-4138-92bd-f28a8aa9d5e2")
+		)
+		(pin "4"
+			(uuid "e2808c6a-16ce-4592-b236-7fad2b7792d1")
+		)
+		(pin "1"
+			(uuid "1943b546-27f8-4b98-b9b9-286347b199a1")
+		)
+		(pin "3"
+			(uuid "c74dfbf2-718b-49a0-9119-b594e1e57323")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "A1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 134.62 212.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4a8a893f-edfe-4d59-baf5-d02e9666a7a1")
+		(property "Reference" "G3"
+			(at 134.62 207.518 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 134.62 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 134.62 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 134.62 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "68450e2e-59ac-4626-be93-8b2dd2218bf3")
+		)
+		(pin "4"
+			(uuid "ff6ddce9-4de0-409a-b340-708f74b6218c")
+		)
+		(pin "1"
+			(uuid "80b22266-b4d0-4921-b712-55285e077390")
+		)
+		(pin "3"
+			(uuid "ecf2ac5a-be16-4f80-a67f-ee403fdcf627")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "G3")
 					(unit 1)
 				)
 			)
@@ -8062,6 +12717,92 @@
 			(project "digital_synth"
 				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
 					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 83.82 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4c9100b4-1431-445c-8f60-646232b5894d")
+		(property "Reference" "NC"
+			(at 83.82 182.118 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 83.82 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 83.82 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 83.82 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c08c80a5-5d11-4463-bdeb-a3b76683fc0e")
+		)
+		(pin "4"
+			(uuid "665bc617-b7ad-4f23-8275-f7df41958b9b")
+		)
+		(pin "1"
+			(uuid "e1664aa3-915d-458f-b2af-2e8f7f4ca6d1")
+		)
+		(pin "3"
+			(uuid "ab6a1d31-9b20-4cb3-9cf7-6969071d701b")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "NC")
 					(unit 1)
 				)
 			)
@@ -8228,6 +12969,210 @@
 		)
 	)
 	(symbol
+		(lib_id "keyboard:Conn_01x14_MountingPin")
+		(at 25.4 217.17 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "512dcf1f-e4ae-447f-8974-22d9f8d43ce9")
+		(property "Reference" "J4"
+			(at 28.448 197.358 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Keyboard_1x14"
+			(at 34.544 195.072 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 25.4 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connectable mounting pin connector, single row, 01x14, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 25.4 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "10"
+			(uuid "e1926b38-285a-47a2-9030-1bcd6ba7c1f2")
+		)
+		(pin "12"
+			(uuid "6997ef00-6533-493a-a849-50794956e955")
+		)
+		(pin "7"
+			(uuid "8ef59df2-ae13-4eee-a5b4-dc795505b4b0")
+		)
+		(pin "14"
+			(uuid "503fb00e-e4b8-4404-838e-d3cf1d4528b7")
+		)
+		(pin "13"
+			(uuid "e0893417-01dc-4105-b882-57e43fbec1fd")
+		)
+		(pin "9"
+			(uuid "a55c4ba4-b3bb-4b3c-b25a-8c2a64f63f8a")
+		)
+		(pin "6"
+			(uuid "fc1220cc-a5df-43b9-a754-31431d895fa1")
+		)
+		(pin "11"
+			(uuid "ba45f4fa-b949-4a7d-8716-1d5f7f83daf0")
+		)
+		(pin "5"
+			(uuid "9f5f04ae-e104-4984-b69d-a2e19b903c46")
+		)
+		(pin "4"
+			(uuid "8970a7b1-dbb3-47fa-b98f-ff3debd74066")
+		)
+		(pin "2"
+			(uuid "cbee573d-bfd7-4a49-a80d-4cf96e03a7ff")
+		)
+		(pin "1"
+			(uuid "67d0992d-2394-4a44-97d2-15e38b32f1d6")
+		)
+		(pin "3"
+			(uuid "b20f9d73-cac0-45d4-b8fc-6687bc07fc24")
+		)
+		(pin "8"
+			(uuid "6863aad0-233a-4edf-843e-79029806526c")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 71.12 237.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5212ada0-83be-474e-afaa-8d167015901b")
+		(property "Reference" "Ab2"
+			(at 71.12 232.918 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 71.12 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 71.12 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 71.12 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9d4d8d15-ed31-4430-b7cf-1498d24565c5")
+		)
+		(pin "4"
+			(uuid "8d275e99-d310-40d6-bd6a-fc3f973142dc")
+		)
+		(pin "1"
+			(uuid "fdb78502-b3a1-4e68-ac26-3484a66ebd4f")
+		)
+		(pin "3"
+			(uuid "5373b950-6cec-452c-9725-e24eb0dba86c")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Ab2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 31.75 127 0)
 		(unit 1)
@@ -8299,6 +13244,365 @@
 			(project "digital_synth"
 				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
 					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 71.12 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5457cc4c-4375-44b2-81e7-8c5d8aaed831")
+		(property "Reference" "Ab4"
+			(at 71.12 194.818 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 71.12 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 71.12 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 71.12 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9e3b846e-bb8b-4c9d-857f-da4ea1b42b4c")
+		)
+		(pin "4"
+			(uuid "ddd7b45e-9e91-461f-ba21-8d68a7f36158")
+		)
+		(pin "1"
+			(uuid "720283e2-7808-4442-8112-8c912cd49b7e")
+		)
+		(pin "3"
+			(uuid "b5324357-4aab-4907-8a9d-3f9845c88351")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Ab4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 83.82 212.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "55a49ba4-73d3-47d4-950e-33095654832d")
+		(property "Reference" "B3"
+			(at 83.82 207.518 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 83.82 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 83.82 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 83.82 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9bf3452b-18db-4b05-ba5f-d536a8b21a34")
+		)
+		(pin "4"
+			(uuid "5611a87b-09e2-48d4-84f3-74fa0a993f0a")
+		)
+		(pin "1"
+			(uuid "a5c4efbc-6c12-4e44-8887-d72cc6fbf201")
+		)
+		(pin "3"
+			(uuid "61ac768d-62f9-436c-a914-76530adb1abd")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "B3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N914")
+		(at 57.15 215.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5664751a-ab44-4927-b5bc-89eba1f82291")
+		(property "Reference" "D3"
+			(at 57.15 211.836 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 57.15 212.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 57.15 220.345 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/85622/1n914.pdf"
+			(at 57.15 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.3A Small Signal Fast Switching Diode, DO-35"
+			(at 57.15 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 57.15 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 57.15 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b636ec1e-aad6-4cb7-8eb1-747bd62bf001")
+		)
+		(pin "2"
+			(uuid "21c7fcd8-42e7-4c70-8ff9-9dae2bf05d62")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 134.62 224.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "570dca3f-6576-47a5-8c2b-81a58cc33739")
+		(property "Reference" "B2"
+			(at 134.62 220.218 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 134.62 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 134.62 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 134.62 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "649d0cf2-633b-49bb-874b-b1059ba796d8")
+		)
+		(pin "4"
+			(uuid "a806b569-5723-4b64-8ef3-225e5e8e520e")
+		)
+		(pin "1"
+			(uuid "662c47b5-f62c-4620-9a31-a95dd14bb937")
+		)
+		(pin "3"
+			(uuid "2250497d-ac0d-4da8-95a5-72744c4bccb2")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "B2")
 					(unit 1)
 				)
 			)
@@ -8619,6 +13923,92 @@
 			(project "digital_synth"
 				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
 					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 160.02 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "59c2540f-9a66-402c-9f32-1d9b6a0e0c50")
+		(property "Reference" "A4"
+			(at 160.02 182.118 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 160.02 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 160.02 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 160.02 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a3846ca9-a050-4011-8daa-842529379771")
+		)
+		(pin "4"
+			(uuid "d084b714-fef5-4ba7-b875-ab3fedb6cb12")
+		)
+		(pin "1"
+			(uuid "af1d3366-005d-494c-a29c-2866f11c6f47")
+		)
+		(pin "3"
+			(uuid "2598abb9-1773-4769-8af9-2a8ead148765")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "A4")
 					(unit 1)
 				)
 			)
@@ -9020,6 +14410,178 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 96.52 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "689d8bf6-805d-40bb-8313-47112a7537a4")
+		(property "Reference" "Bb4"
+			(at 96.52 245.618 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 96.52 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 96.52 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 96.52 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e37bfd63-76f0-4390-9943-0106ecb242af")
+		)
+		(pin "4"
+			(uuid "42b7cecc-ff8b-466d-bba4-e0363578f9bd")
+		)
+		(pin "1"
+			(uuid "eae2d023-9c35-47bb-862b-170192fefb0f")
+		)
+		(pin "3"
+			(uuid "c8daf570-3ddb-465a-aac7-143811e99da2")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Bb4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 121.92 212.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6b3a696f-d6b1-4fb8-9f38-5be5d704382f")
+		(property "Reference" "Ab3"
+			(at 121.92 207.518 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 121.92 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 121.92 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 121.92 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6d0e7807-8eaa-4108-946b-9e5ec9c93928")
+		)
+		(pin "4"
+			(uuid "dd19e5ee-7d4b-4371-9052-ecfe1c85bce8")
+		)
+		(pin "1"
+			(uuid "72e03f09-22f0-48f9-b4e7-c445a69c0c18")
+		)
+		(pin "3"
+			(uuid "4663aac0-13b1-4715-bdce-d210db550220")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Ab3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Potentiometer")
 		(at 311.15 128.27 0)
 		(mirror y)
@@ -9138,6 +14700,279 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 134.62 237.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6d8c7194-7302-46fd-8282-8d77d008ecf2")
+		(property "Reference" "Eb1"
+			(at 134.62 232.918 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 134.62 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 134.62 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 134.62 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "08d56845-a00f-4b06-8be1-9d0e96f67bc1")
+		)
+		(pin "4"
+			(uuid "242106a4-6b66-46e7-80f7-c5e23d2ce0fc")
+		)
+		(pin "1"
+			(uuid "82fea1a5-2a35-499b-8c21-d735d05d216f")
+		)
+		(pin "3"
+			(uuid "de493067-111e-452f-a85a-f59727dbbeab")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Eb1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 160.02 237.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6f0b2867-3550-42ec-8707-635c989bcefb")
+		(property "Reference" "Db1"
+			(at 160.02 232.918 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 160.02 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 160.02 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 160.02 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "829f200d-1018-4506-8560-c639dc46758d")
+		)
+		(pin "4"
+			(uuid "2bbdfb52-2f0b-47c6-a835-318a4d97198c")
+		)
+		(pin "1"
+			(uuid "c57487e2-d7e4-41ee-9dba-818595b7bb3c")
+		)
+		(pin "3"
+			(uuid "614dc865-6124-4a84-8027-74df8d5a2c5e")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Db1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N914")
+		(at 57.15 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "728631c7-62c2-4f8c-9b65-32dc9b0557e8")
+		(property "Reference" "D1"
+			(at 57.15 186.436 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 57.15 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 57.15 194.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/85622/1n914.pdf"
+			(at 57.15 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.3A Small Signal Fast Switching Diode, DO-35"
+			(at 57.15 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 57.15 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 57.15 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8350c188-1b3a-4037-b7cd-41a2867f4c13")
+		)
+		(pin "2"
+			(uuid "64d31d9f-77cb-43cd-90e0-c84e83484c59")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small_US")
 		(at 44.45 80.01 0)
 		(unit 1)
@@ -9213,6 +15048,92 @@
 			(project "digital_synth"
 				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 160.02 212.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "730dbfab-3a1f-4a6a-a65f-c8deb6c0a4f0")
+		(property "Reference" "F3"
+			(at 160.02 207.518 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 160.02 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 160.02 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 160.02 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5a523dde-f1a8-41c1-ba92-8bdd02df312a")
+		)
+		(pin "4"
+			(uuid "9ddcef18-eec4-47b9-9fe5-1de263191086")
+		)
+		(pin "1"
+			(uuid "fd586723-6c1f-44a0-b8cf-628b4ba74e7f")
+		)
+		(pin "3"
+			(uuid "36199243-8adb-4f2f-aa38-bec9fda48979")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "F3")
 					(unit 1)
 				)
 			)
@@ -9298,6 +15219,92 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 134.62 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "78ef936a-7be0-49f2-bc11-a4bfb06d6fd0")
+		(property "Reference" "B4"
+			(at 134.62 182.118 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 134.62 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 134.62 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 134.62 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b296111c-cd93-4f96-b5bc-8d3b94a6065d")
+		)
+		(pin "4"
+			(uuid "2a37adac-2e83-49c5-8804-08656e7e6252")
+		)
+		(pin "1"
+			(uuid "8be1b55f-835e-4f6b-822a-67fb556f416e")
+		)
+		(pin "3"
+			(uuid "3632b12f-4914-4f81-8fa1-5259bf87de0c")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "B4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 107.95 55.88 0)
 		(unit 1)
@@ -9375,6 +15382,92 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 121.92 224.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7dd287a8-63c1-4533-b853-57cffadfcdc8")
+		(property "Reference" "C2"
+			(at 121.92 220.218 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 121.92 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 121.92 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 121.92 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "238f95e8-4a09-4856-81ca-1da202ee508e")
+		)
+		(pin "4"
+			(uuid "1b6051ca-4bab-42d1-b779-a302497f8695")
+		)
+		(pin "1"
+			(uuid "021e797e-0c91-44fe-8f2b-21f17434980e")
+		)
+		(pin "3"
+			(uuid "1668cc71-2cbe-44ba-b84c-8a1fc8ac4b60")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 68.58 24.13 0)
 		(unit 1)
@@ -9446,6 +15539,92 @@
 			(project "digital_synth"
 				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
 					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 160.02 224.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "81c110a4-ab59-4318-886c-8cebfa2f87d0")
+		(property "Reference" "A2"
+			(at 160.02 220.218 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 160.02 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 160.02 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 160.02 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "66733d97-6451-4e0e-a806-f47123c910b0")
+		)
+		(pin "4"
+			(uuid "4e68c9e7-74c5-4948-9996-290e2dee012a")
+		)
+		(pin "1"
+			(uuid "c1ad6996-1ae4-40b4-aceb-7a65a3062dcd")
+		)
+		(pin "3"
+			(uuid "23e523da-4b17-4bb9-9521-5cb41ff8edf3")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "A2")
 					(unit 1)
 				)
 			)
@@ -9804,9 +15983,8 @@
 		)
 	)
 	(symbol
-		(lib_id "keyboard:Conn_01x14_MountingPin")
-		(at 196.85 48.26 0)
-		(mirror y)
+		(lib_id "Switch:SW_MEC_5G")
+		(at 147.32 250.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9814,31 +15992,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "858dbdad-ade3-4a71-a0e1-a2028fe25361")
-		(property "Reference" "J1"
-			(at 197.612 28.448 0)
+		(uuid "8529c015-dc83-4c02-b93c-7349083c24a8")
+		(property "Reference" "Gb1"
+			(at 147.32 245.618 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Keyboard_1x14"
-			(at 203.708 26.162 0)
+		(property "Value" "SW_DPST_x2"
+			(at 147.32 246.38 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 196.85 48.26 0)
+			(at 147.32 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9848,8 +16025,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 196.85 48.26 0)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 147.32 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9859,8 +16036,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connectable mounting pin connector, single row, 01x14, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 196.85 48.26 0)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 147.32 250.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9869,53 +16046,23 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "10"
-			(uuid "0e20fd7b-9641-40da-a8f0-45504d6a55fc")
-		)
-		(pin "12"
-			(uuid "e71ba839-5a6c-4c41-b723-3d141654f18c")
-		)
-		(pin "7"
-			(uuid "3a3769b3-7da0-4e30-bff5-bc21ef21f3c3")
-		)
-		(pin "14"
-			(uuid "5f15f4cc-56aa-465a-8d84-3b9583964b59")
-		)
-		(pin "13"
-			(uuid "b2b5c3eb-88fb-4923-a7c5-248a9bda1f91")
-		)
-		(pin "9"
-			(uuid "63c04281-f35c-4e89-9147-c8b7690ad088")
-		)
-		(pin "6"
-			(uuid "8a73bd97-1c05-4e0b-9cb6-21adeab9a9e0")
-		)
-		(pin "11"
-			(uuid "93568d5d-51a1-4700-bcb3-07ac9e2f8796")
-		)
-		(pin "5"
-			(uuid "049ff0c7-d48f-44a2-9ab8-cec025b06910")
-		)
-		(pin "4"
-			(uuid "ab4cb141-6683-4194-b996-20f7278b7091")
 		)
 		(pin "2"
-			(uuid "211a6dc6-a1dd-4015-ba9d-92983ff1828e")
+			(uuid "196adc78-7d8a-4bc5-a2d7-f569d421f21e")
+		)
+		(pin "4"
+			(uuid "32e7e937-ab19-480e-b2a4-b0825b1c17e1")
 		)
 		(pin "1"
-			(uuid "ab0a43e8-c02c-4ff5-972d-2252c2cbe60e")
+			(uuid "1e92a4a1-daf7-4d9a-86c4-421cb0fab183")
 		)
 		(pin "3"
-			(uuid "b726dfef-08c8-47cb-ab4e-2447c425e239")
-		)
-		(pin "8"
-			(uuid "eef9e05f-b2c1-4b8a-894d-d26b96fac37e")
+			(uuid "200a3672-ba8d-4083-9910-c1a7b496cbfe")
 		)
 		(instances
 			(project "digital_synth"
 				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
-					(reference "J1")
+					(reference "Gb1")
 					(unit 1)
 				)
 			)
@@ -10717,6 +16864,92 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 109.22 237.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9236f74a-5348-484c-8d3e-0eac85194464")
+		(property "Reference" "F2"
+			(at 109.22 232.918 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 109.22 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 109.22 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 109.22 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "42b185bd-0645-496a-919b-1bc4f729b45d")
+		)
+		(pin "4"
+			(uuid "ea7dc1b0-195b-4d43-ab5d-75844789ea85")
+		)
+		(pin "1"
+			(uuid "2c9a321f-8b6b-40b9-bdd8-4c03440a25df")
+		)
+		(pin "3"
+			(uuid "1420d560-d853-40b8-8e2b-2e9f690c331d")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "F2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 346.71 134.62 0)
 		(mirror y)
@@ -10871,6 +17104,350 @@
 			(project "digital_synth"
 				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
 					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 109.22 212.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "963fa5a2-4396-442e-aa23-3e75aa39570f")
+		(property "Reference" "A3"
+			(at 109.22 207.518 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 109.22 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 109.22 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 109.22 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e272dcbf-64ad-48ac-b1b7-88017c57a920")
+		)
+		(pin "4"
+			(uuid "a79189e1-b3b8-41ad-afb8-87eacae93c54")
+		)
+		(pin "1"
+			(uuid "39f2e02d-973f-4045-94ad-73abdea46a6d")
+		)
+		(pin "3"
+			(uuid "0b459482-5db0-4723-8e08-7aa6723ea16f")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "A3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 109.22 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "96e3834a-544b-4899-9f49-acf8a64ce9a2")
+		(property "Reference" "F4"
+			(at 109.22 194.818 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 109.22 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 109.22 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 109.22 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c493297b-37a1-4110-811f-2320b1605f6d")
+		)
+		(pin "4"
+			(uuid "15e5a16a-b337-4ba5-aa3a-4f419c898cfb")
+		)
+		(pin "1"
+			(uuid "091f8905-e765-4687-a5dd-7009309af72f")
+		)
+		(pin "3"
+			(uuid "9abf3fc3-2be1-4c50-9c5c-91e083a5d1f6")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "F4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 134.62 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a321e97-edd3-473a-b36b-0e12a4789348")
+		(property "Reference" "G1"
+			(at 134.62 245.618 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 134.62 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 134.62 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 134.62 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "af2e892e-973a-494a-a88a-9c8e70917a15")
+		)
+		(pin "4"
+			(uuid "0e648e2e-1542-4810-aa7d-c51f75a3c6f7")
+		)
+		(pin "1"
+			(uuid "40f8a4b6-16cb-4a80-a8d3-654a95b7d8b6")
+		)
+		(pin "3"
+			(uuid "6ce92421-ed07-40e5-9cdf-c224c3f2aed6")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "G1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 147.32 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9ca62f04-4de0-4b15-aee3-bd131f377711")
+		(property "Reference" "Bb4"
+			(at 147.32 182.118 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 147.32 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 147.32 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 147.32 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3ea5ccd2-49f3-4d83-88dd-058ebe93937f")
+		)
+		(pin "4"
+			(uuid "6f18ce12-9c73-4e87-be0c-483566363ff2")
+		)
+		(pin "1"
+			(uuid "650e8e72-a840-43b8-8849-86fb37f7c3b6")
+		)
+		(pin "3"
+			(uuid "8f2c4ae9-471f-428f-a4e8-2b8d7a5a7492")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Bb4")
 					(unit 1)
 				)
 			)
@@ -11066,6 +17643,193 @@
 			(project "digital_synth"
 				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N914")
+		(at 57.15 228.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a183aa2b-ca0d-428f-b494-5b0ee2a54c0f")
+		(property "Reference" "D4"
+			(at 57.15 224.536 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 57.15 224.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 57.15 233.045 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/85622/1n914.pdf"
+			(at 57.15 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.3A Small Signal Fast Switching Diode, DO-35"
+			(at 57.15 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 57.15 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 57.15 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2374afbe-7401-4b39-adb5-17a96144aee4")
+		)
+		(pin "2"
+			(uuid "b009a8cf-d912-41a7-89fe-819706f1b712")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 96.52 224.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a3cd1cf6-d245-4c54-a089-6b0ec918562d")
+		(property "Reference" "D2"
+			(at 96.52 220.218 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 96.52 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 96.52 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 96.52 224.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "312b88c5-0056-49e1-9244-091946445006")
+		)
+		(pin "4"
+			(uuid "48ede2bc-573b-4d31-aaeb-405a6884f283")
+		)
+		(pin "1"
+			(uuid "1356da92-7a1f-4fa9-810a-eb2820271b4d")
+		)
+		(pin "3"
+			(uuid "04aaeeac-aba3-41b2-bd1b-e7cfe415ab84")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -11310,6 +18074,193 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 121.92 237.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a97a85e2-e5c9-4200-bc5f-704a6b2cbe1a")
+		(property "Reference" "E1"
+			(at 121.92 232.918 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 121.92 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 121.92 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 121.92 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fc4d4262-b594-4bcf-8cb3-61c73a290fa4")
+		)
+		(pin "4"
+			(uuid "59b5605f-cefa-4213-8330-7272e4918267")
+		)
+		(pin "1"
+			(uuid "8090a9fb-6551-4b95-92cd-c8422bde08d5")
+		)
+		(pin "3"
+			(uuid "b82d9be6-be30-4b84-9bff-6e57de9ab873")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "E1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N914")
+		(at 57.15 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b12f0bb0-9cd7-4875-b273-2fd0e7c83e69")
+		(property "Reference" "D6"
+			(at 57.15 249.936 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 57.15 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 57.15 258.445 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/85622/1n914.pdf"
+			(at 57.15 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.3A Small Signal Fast Switching Diode, DO-35"
+			(at 57.15 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 57.15 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 57.15 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb82fa37-7908-4b6e-b3a1-3c58b8d7148c")
+		)
+		(pin "2"
+			(uuid "fe3f6989-9f20-4c74-afff-beba1fa24d55")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 63.5 48.26 180)
 		(unit 1)
@@ -11381,6 +18332,92 @@
 			(project "digital_synth"
 				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 147.32 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b515192d-c3fc-4138-ac50-28adc7f2f3b4")
+		(property "Reference" "D3"
+			(at 147.32 194.818 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 147.32 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 147.32 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 147.32 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "40980131-0493-4584-b430-279042a0a91b")
+		)
+		(pin "4"
+			(uuid "2a72398e-cff5-4d9a-808a-a4ad3e0a7b53")
+		)
+		(pin "1"
+			(uuid "b33dd8de-da8f-433b-9da8-a93ea51f00a1")
+		)
+		(pin "3"
+			(uuid "50903bb7-cf7a-440a-a962-2d03611b9296")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -11993,6 +19030,279 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 96.52 212.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c8e468fd-c10a-4f43-8a95-49cd025c8b05")
+		(property "Reference" "Bb3"
+			(at 96.52 207.518 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 96.52 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 96.52 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 96.52 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0537cf66-7bb9-4f6f-952e-eb884f67db19")
+		)
+		(pin "4"
+			(uuid "d4c6acb3-a576-4ad8-886d-899c9659d5e6")
+		)
+		(pin "1"
+			(uuid "055af085-fed1-4af3-a57a-089a87638b75")
+		)
+		(pin "3"
+			(uuid "1b6744ef-7078-4d52-a950-557a741f27ae")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "Bb3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N914")
+		(at 57.15 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c91e90a5-51fd-40d3-a839-eda96cde3209")
+		(property "Reference" "D2"
+			(at 57.15 199.136 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 57.15 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 57.15 207.645 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/85622/1n914.pdf"
+			(at 57.15 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.3A Small Signal Fast Switching Diode, DO-35"
+			(at 57.15 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 57.15 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 57.15 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1b92f82-b6fb-45bc-9932-708f3a2f4e5c")
+		)
+		(pin "2"
+			(uuid "12619129-a137-4108-b135-a4e0b6b34a81")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 83.82 237.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "caa73d3e-0f8a-4d69-ad27-717cbcb6c29d")
+		(property "Reference" "G2"
+			(at 83.82 232.918 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 83.82 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 83.82 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 83.82 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e0d6f9d4-d700-4163-aeb9-e8a2b9029f80")
+		)
+		(pin "4"
+			(uuid "035dd057-9756-4a17-aabb-040d478fd5e1")
+		)
+		(pin "1"
+			(uuid "c8b3abf8-c990-4eb0-b96e-a437cc29ea08")
+		)
+		(pin "3"
+			(uuid "2dd4b707-c428-4d3a-80cd-e425575ceb40")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "G2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 109.22 72.39 0)
 		(unit 1)
@@ -12149,6 +19459,193 @@
 			(project "digital_synth"
 				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 121.92 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce399fce-8acf-4a2a-8ef5-0d213a6a9bba")
+		(property "Reference" "C4"
+			(at 121.92 182.118 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 121.92 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 121.92 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 121.92 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a5da5f07-9370-4cca-9e5a-3a01398daf6d")
+		)
+		(pin "4"
+			(uuid "0ad93802-6f6e-4c5f-8446-b511fee769b3")
+		)
+		(pin "1"
+			(uuid "d8ad92c0-db8e-4417-bd95-24e1b9412e0f")
+		)
+		(pin "3"
+			(uuid "83f7e5a4-69b5-4f3a-9d06-5f75af78c9da")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N914")
+		(at 57.15 241.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cf3dfd46-fac1-4aec-98c7-57e9b260d6ea")
+		(property "Reference" "D5"
+			(at 57.15 237.236 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 57.15 237.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+			(at 57.15 245.745 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/85622/1n914.pdf"
+			(at 57.15 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.3A Small Signal Fast Switching Diode, DO-35"
+			(at 57.15 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 57.15 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 57.15 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a84b916-6277-44ec-9487-8894315979ec")
+		)
+		(pin "2"
+			(uuid "4c4f03aa-4ca8-4fbe-88a3-3b4c228aa324")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -13435,6 +20932,178 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 109.22 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f538675f-13f9-4069-8aab-e7ff79490721")
+		(property "Reference" "NC"
+			(at 109.22 182.118 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 109.22 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 109.22 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 109.22 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a9e7e313-04f1-436a-bcef-6472cfab4c8d")
+		)
+		(pin "4"
+			(uuid "999619b1-0956-4ef9-aec0-7ecbf6f5e60e")
+		)
+		(pin "1"
+			(uuid "e297253f-08b8-4380-b795-a61f0ed36602")
+		)
+		(pin "3"
+			(uuid "314cddc6-7660-44dd-b43f-92bda82e6d3f")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "NC")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 71.12 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f5615c23-008f-4268-a1c6-fe88e22ce914")
+		(property "Reference" "C1"
+			(at 71.12 245.618 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 71.12 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 71.12 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 71.12 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e6ab6a18-ae2c-4e66-a7ed-aa0bd4d5841d")
+		)
+		(pin "4"
+			(uuid "9aecc579-b116-4d2a-bc08-2a91e6c2d52e")
+		)
+		(pin "1"
+			(uuid "70d82e2e-9973-44db-b24e-9d3f26ff82aa")
+		)
+		(pin "3"
+			(uuid "dfb04924-efb1-4296-86cd-1a51b278126c")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 267.97 33.02 0)
 		(mirror x)
@@ -13587,6 +21256,92 @@
 			(project "digital_synth"
 				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
 					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_MEC_5G")
+		(at 71.12 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fa638985-506f-4416-bd64-85ea4bd0f47b")
+		(property "Reference" "NC"
+			(at 71.12 182.118 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_DPST_x2"
+			(at 71.12 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5G.pdf"
+			(at 71.12 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "MEC 5G single pole normally-open tactile switch"
+			(at 71.12 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "13b4723f-a4a3-42cf-b6ff-09af4fe359d0")
+		)
+		(pin "4"
+			(uuid "7ceb33ed-4261-43ca-b110-f8f776f40f43")
+		)
+		(pin "1"
+			(uuid "0a7af34f-11c7-458f-8df6-7954cd88bbab")
+		)
+		(pin "3"
+			(uuid "529b7150-3885-46b9-a5c9-9cf59d963094")
+		)
+		(instances
+			(project "digital_synth"
+				(path "/bcc0a605-6a11-4b46-829c-c98af7bbeeeb"
+					(reference "NC")
 					(unit 1)
 				)
 			)
